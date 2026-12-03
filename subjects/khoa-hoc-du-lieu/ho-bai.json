@@ -31,6 +31,10 @@
     {
       "id": 8,
       "title": "Học máy có giám sát"
+    },
+    {
+      "id": 9,
+      "title": "Không phân chương"
     }
   ],
   "families": [
@@ -607,6 +611,13 @@
       "name": "Khám phá dữ liệu trước khi mô hình hóa",
       "procedure": "Dùng info/describe/countplot/histplot để kiểm tra số dòng, thiếu, phân phối nhãn (mất cân bằng?) và thang đo trước khi chọn mô hình và metric.",
       "theory": "00 Mục lục"
+    },
+    {
+      "code": "SHUB-FINALS",
+      "chapter": 9,
+      "name": "Đề cuối kì SHub",
+      "procedure": "Xem lời giải của từng câu trong đề.",
+      "theory": ""
     }
   ]
 }
