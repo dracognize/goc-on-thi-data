@@ -34,7 +34,11 @@
     },
     {
       "id": 9,
-      "title": "Không phân chương"
+      "title": "SHub"
+    },
+    {
+      "id": 10,
+      "title": "Studocu"
     }
   ],
   "families": [
@@ -615,7 +619,14 @@
     {
       "code": "SHUB-FINALS",
       "chapter": 9,
-      "name": "Đề cuối kì SHub",
+      "name": "SHub",
+      "procedure": "Xem lời giải của từng câu trong đề.",
+      "theory": ""
+    },
+    {
+      "code": "STUDOCU-EXAMS",
+      "chapter": 10,
+      "name": "Studocu",
       "procedure": "Xem lời giải của từng câu trong đề.",
       "theory": ""
     }

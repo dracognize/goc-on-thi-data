@@ -6,6 +6,10 @@
 
 Đề 01–24 có 40 câu mỗi đề. [Câu hỏi, đáp án và lời giải gốc](cau-hoi/chuong-09.json).
 
+## Đề và bộ ôn tập Studocu
+
+8 bộ gồm 282 câu có đáp án và lời giải. [Câu hỏi Studocu](cau-hoi/chuong-10.json).
+
 ## Ôn theo chương
 
 - [Chương 00 · Chiến lược ôn theo buổi](notes/00%20%C4%90i%E1%BB%81u%20h%C6%B0%E1%BB%9Bng/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C3%B4n%20theo%20bu%E1%BB%95i.md)
