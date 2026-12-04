@@ -9471,5 +9471,2205 @@
     "confidence": "da-duyet",
     "duplicateOf": null,
     "status": "active"
+  },
+  {
+    "id": "Q97601",
+    "chapter": 6,
+    "question": "Bảng doanh số theo cửa hàng và tháng ở dạng rộng được bố trí thế nào?",
+    "choices": {
+      "A": "Mỗi cửa hàng một hàng, tất cả tháng trong một ô.",
+      "B": "Mỗi cửa hàng một hàng, mỗi tháng một cột.",
+      "C": "Mỗi cặp cửa hàng–tháng một hàng.",
+      "D": "Mỗi tháng một hàng, tên cửa hàng là một cột."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Trong bố trí này, các giá trị khác nhau của biến tháng trở thành nhãn cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97602",
+    "chapter": 6,
+    "question": "Reshaping, chẳng hạn chuyển từ dạng dài sang dạng rộng, có mục đích chính gì?",
+    "choices": {
+      "A": "Xóa bản ghi trùng hoặc thiếu.",
+      "B": "Đưa số liệu về cùng thang đo.",
+      "C": "Đổi cách bố trí dữ liệu theo hàng và cột.",
+      "D": "Đổi cột văn bản thành số."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Reshaping đổi cách biểu diễn dữ liệu để thuận tiện cho phép tính hay biểu đồ.",
+    "status": "active"
+  },
+  {
+    "id": "Q97603",
+    "chapter": 6,
+    "question": "q1 có 3 hàng với san_pham và doanh_thu. q2 có 2 hàng và thêm chi_phi. pd.concat([q1, q2]) mặc định cho gì?",
+    "choices": {
+      "A": "5 hàng, 3 cột, chi_phi thiếu ở 3 hàng của q1.",
+      "B": "5 hàng, 2 cột chung.",
+      "C": "2 hàng, 3 cột của q2.",
+      "D": "ValueError vì hai bảng khác số cột."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "concat mặc định nối theo hàng và lấy hợp các nhãn cột. Các ô không có cột tương ứng được điền NaN.",
+    "status": "active"
+  },
+  {
+    "id": "Q97604",
+    "chapter": 6,
+    "question": "Bảng nào có thể groupby('Quy') trực tiếp để tính doanh thu trung bình từng quý?",
+    "choices": {
+      "A": "Có cột ChiNhanh, Quy, DoanhThu và mỗi cặp chi nhánh–quý một hàng.",
+      "B": "Có ChiNhanh, TongDoanhThu, TrungBinh.",
+      "C": "Có chỉ mục ChiNhanh và 4 cột Q1 đến Q4.",
+      "D": "Có ChiNhanh và 4 cột DT_Q1 đến DT_Q4."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "groupby cần khóa Quy. Bảng dạng dài có cột này và có thể lấy trung bình DoanhThu theo từng nhóm.",
+    "status": "active"
+  },
+  {
+    "id": "Q97605",
+    "chapter": 6,
+    "question": "df_idx có MultiIndex theo thứ tự Store và Dept. Biểu thức nào lấy các hàng có Dept = 5 ở mọi cửa hàng?",
+    "choices": {
+      "A": "df_idx.loc[5, 'Dept']",
+      "B": "df_idx.xs(5, level='Dept')",
+      "C": "df_idx.xs('Dept', level=5)",
+      "D": "df_idx.xs(5, level='Store')"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "xs chọn nhãn 5 trên cấp chỉ định bởi level, nên kết quả gồm mọi Store có Dept = 5.",
+    "status": "active"
+  },
+  {
+    "id": "Q97606",
+    "chapter": 6,
+    "question": "Bảng chi_nhanh có 4 hàng, bảng thang có 3 hàng. Cần tạo mọi cặp chi nhánh–tháng. Chọn how nào và có bao nhiêu hàng?",
+    "choices": {
+      "A": "inner, 12 hàng.",
+      "B": "outer, 12 hàng.",
+      "C": "outer, 7 hàng.",
+      "D": "cross, 12 hàng."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Cross join tạo tích Descartes của hai bảng, cho 4 × 3 = 12 cặp.",
+    "status": "active"
+  },
+  {
+    "id": "Q97607",
+    "chapter": 6,
+    "question": "customers dùng mã khách làm chỉ mục, mã C002 của Bob xuất hiện một lần. orders có hai đơn của Bob. pd.merge(orders, customers, left_on='customer_code', right_index=True) có mấy dòng chứa thông tin Bob?",
+    "choices": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "0"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mỗi đơn của Bob khớp với cùng một hàng trong customers. Hai đơn tạo hai dòng kết quả.",
+    "status": "active"
+  },
+  {
+    "id": "Q97608",
+    "chapter": 6,
+    "question": "Trong pd.merge(customers, orders, on='ma_khach', how=...), cần giữ mọi khách và chỉ lấy đơn khớp. Chọn gì?",
+    "choices": {
+      "A": "'outer'",
+      "B": "'left'",
+      "C": "'right'",
+      "D": "'inner'"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "customers là bảng trái. Left join giữ cả khách chưa có đơn và điền thiếu vào phần thuộc bảng phải.",
+    "status": "active"
+  },
+  {
+    "id": "Q97609",
+    "chapter": 6,
+    "question": "df có một hàng mỗi sinh viên và hai nhãn cột ('Score', 'Math'), ('Score', 'Physics'). df.stack(level=1, future_stack=True) làm gì?",
+    "choices": {
+      "A": "Cộng điểm hai môn vào cột Score.",
+      "B": "Đưa tên môn xuống chỉ mục hàng, giữ Score làm cột.",
+      "C": "Giữ mỗi sinh viên một hàng và đổi tên cột thành Math, Physics.",
+      "D": "Tạo Score_Math và Score_Physics trên cùng hàng."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "stack chuyển cấp cột level=1 sang chỉ mục hàng. Cấp ngoài Score vẫn là nhãn cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97610",
+    "chapter": 6,
+    "question": "Bảng bán hàng có 2 hàng mã X, bảng giá có 3 hàng mã X. Inner join theo mã sản phẩm cho bao nhiêu hàng mã X?",
+    "choices": {
+      "A": "2",
+      "B": "3",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mỗi hàng mã X bên trái khớp với cả ba hàng mã X bên phải. Kết quả là 2 × 3 = 6.",
+    "status": "active"
+  },
+  {
+    "id": "Q97611",
+    "chapter": 6,
+    "question": "df đang dùng Ngay làm chỉ mục. df.set_index('Ma CP', append=True) trả về chỉ mục gì?",
+    "choices": {
+      "A": "(Ngay, Ma CP) gồm hai cấp.",
+      "B": "Chỉ Ma CP.",
+      "C": "Ma CP thành chỉ mục thứ hai nhưng đồng thời luôn giữ ở cột.",
+      "D": "ValueError vì đã có chỉ mục."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "append=True thêm nhãn mới sau nhãn hiện có. drop=True mặc định bỏ Ma CP khỏi danh sách cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97612",
+    "chapter": 6,
+    "question": "df2 có chỉ mục cột ba cấp Revenue, năm 2024 hoặc 2025, và quý Q1 hoặc Q2. df2['Revenue', 2025] trả về gì?",
+    "choices": {
+      "A": "DataFrame bốn cột cho hai năm.",
+      "B": "DataFrame hai cột Q1 và Q2 năm 2025.",
+      "C": "Series tổng hai quý.",
+      "D": "KeyError vì thiếu cấp quý."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Khóa phần đầu chọn Revenue ở 2025 và để lại các nhãn quý làm nhãn cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97613",
+    "chapter": 6,
+    "question": "df có City, T1 và T2. df.melt(value_vars=['T1', 'T2']) có những cột nào?",
+    "choices": {
+      "A": "City, variable, value",
+      "B": "City, T1, T2",
+      "C": "variable, value",
+      "D": "T1, T2"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Không truyền id_vars nên City không được giữ. Các nhãn tháng nằm trong variable và số liệu nằm trong value.",
+    "status": "active"
+  },
+  {
+    "id": "Q97614",
+    "chapter": 6,
+    "question": "Phát biểu nào về MultiIndex là sai?",
+    "choices": {
+      "A": "Chỉ có tối đa hai cấp.",
+      "B": "Có thể truy vấn một hoặc nhiều cấp.",
+      "C": "set_index(['Store', 'Dept']) có thể tạo hai cấp.",
+      "D": "Mỗi cấp có thể có tên riêng."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "MultiIndex hỗ trợ nhiều hơn hai cấp, ví dụ Region, Channel, Year và Quarter.",
+    "status": "active"
+  },
+  {
+    "id": "Q97615",
+    "chapter": 6,
+    "question": "customers có 001–004, orders có đơn của 001–003 và 009. Kiểu merge nào giữ khách 004 và loại đơn 009 khi customers đứng trước?",
+    "choices": {
+      "A": "left",
+      "B": "right",
+      "C": "inner",
+      "D": "outer"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Left join giữ các khóa của customers, gồm 004. Đơn 009 không có khóa tương ứng bên trái nên bị loại.",
+    "status": "active"
+  },
+  {
+    "id": "Q97616",
+    "chapter": 6,
+    "question": "orders chứa order_id trong chỉ mục và customer_code trong cột. Điều gì xảy ra với order_id sau pd.merge(orders, customers.reset_index(), on='customer_code')?",
+    "choices": {
+      "A": "Thành cột đầu tiên.",
+      "B": "Gây lỗi vì chưa thành cột.",
+      "C": "Vẫn là chỉ mục hàng.",
+      "D": "Kết quả có chỉ mục mới và không chứa order_id."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Phép gộp theo cột bỏ qua chỉ mục của hai bên. Để giữ order_id, đặt lại chỉ mục của orders trước khi gộp.",
+    "status": "active"
+  },
+  {
+    "id": "Q97617",
+    "chapter": 6,
+    "question": "Bảng khảo sát có MaKH, KhuVuc và Q1–Q5. melt() cần dùng đối số nào để giữ mã và khu vực, trải điểm sang hàng?",
+    "choices": {
+      "A": "id_vars là Q1–Q5, value_vars là MaKH và KhuVuc.",
+      "B": "id_vars chỉ là KhuVuc, value_vars là Q1–Q5.",
+      "C": "id_vars là MaKH và KhuVuc, value_vars là Q1–Q5.",
+      "D": "id_vars chỉ là MaKH, value_vars là Q1–Q5."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "MaKH và KhuVuc được lặp lại trên các hàng, mỗi hàng đại diện cho một cặp người trả lời và câu hỏi.",
+    "status": "active"
+  },
+  {
+    "id": "Q97618",
+    "chapter": 6,
+    "question": "Gọi df.set_index(['Region', 'Channel', 'Year', 'Quarter']) mà không gán kết quả. df thay đổi gì?",
+    "choices": {
+      "A": "Mất bốn cột, còn chỉ mục cũ.",
+      "B": "Báo lỗi vì thiếu inplace=True.",
+      "C": "Giữ nguyên cột và chỉ mục ban đầu.",
+      "D": "Dùng bốn chỉ mục mới."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "set_index() mặc định trả về DataFrame khác. Cần gán kết quả hoặc dùng inplace=True để cập nhật df.",
+    "status": "active"
+  },
+  {
+    "id": "Q97619",
+    "chapter": 6,
+    "question": "Inner join có khớp khóa 'HN01' và 'hn01 ' không? Cần xử lý ra sao?",
+    "choices": {
+      "A": "Không. Dùng str.strip().str.upper() trên khóa hai bảng.",
+      "B": "KeyError. Chỉ cần đổi tên cột.",
+      "C": "Không. Đổi sang outer để ghép hai mã vào cùng hàng.",
+      "D": "Có. Pandas tự chuẩn hóa chuỗi."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Pandas so chuỗi chính xác. Chuẩn hóa khoảng trắng và kiểu chữ đưa hai khóa về cùng giá trị HN01.",
+    "status": "active"
+  },
+  {
+    "id": "Q97620",
+    "chapter": 6,
+    "question": "don_hang có 1.200 hàng, mỗi mã khách đều có đúng một hàng khớp trong khach_hang. Left join từ don_hang có bao nhiêu hàng?",
+    "choices": {
+      "A": "360.000",
+      "B": "1.500",
+      "C": "1.200",
+      "D": "300"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mỗi đơn khớp một hàng khách, nên không có đơn mất đi hoặc được nhân bản.",
+    "status": "active"
+  },
+  {
+    "id": "Q97621",
+    "chapter": 6,
+    "question": "df có chỉ mục mã cửa hàng và các cột T1, T2, T3. df.stack(future_stack=True) trả về gì?",
+    "choices": {
+      "A": "DataFrame có chỉ mục cột hai cấp.",
+      "B": "DataFrame có cột level_1.",
+      "C": "Series có hai cấp chỉ mục là mã cửa hàng và tên tháng.",
+      "D": "Series chỉ có một cấp tên tháng."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Các cột tháng được chuyển vào cấp trong của chỉ mục hàng. Vì không còn cột sau stack, kết quả là một Series.",
+    "status": "active"
+  },
+  {
+    "id": "Q97622",
+    "chapter": 6,
+    "question": "s1 và s2 là hai Series không có tên. pd.concat([s1, s2], axis=1) trả về gì?",
+    "choices": {
+      "A": "TypeError.",
+      "B": "DataFrame có hai cột 0 và 1.",
+      "C": "DataFrame có hai cột s1 và s2.",
+      "D": "DataFrame có hai cột x và y."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Nối theo cột biến mỗi Series thành một cột. Pandas dùng nhãn số khi Series không có tên.",
+    "status": "active"
+  },
+  {
+    "id": "Q97623",
+    "chapter": 6,
+    "question": "s1 có a = 1, b = NaN. s2 có b = 10, c = 20. s1.combine_first(s2) cho gì?",
+    "choices": {
+      "A": "a = 1, b = NaN",
+      "B": "a = 1, b = 10",
+      "C": "a = 1, b = 10, c = 20",
+      "D": "b = 10"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Kết quả giữ a của s1, dùng s2 để điền b và thêm c. Chỉ mục kết quả gồm hợp nhãn hai Series.",
+    "status": "active"
+  },
+  {
+    "id": "Q97624",
+    "chapter": 6,
+    "question": "Phát biểu nào về pd.concat() là sai?",
+    "choices": {
+      "A": "Nối theo hàng yêu cầu mọi bảng có cùng số cột.",
+      "B": "join='inner' giữ các nhãn chung ở trục còn lại.",
+      "C": "Nối từ từ điển có thể dùng khóa làm cấp ngoài của chỉ mục.",
+      "D": "Hàm trả kết quả và giữ nguyên bảng đầu vào."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "concat mặc định lấy hợp các cột khi nối hàng. Bảng có số cột khác nhau vẫn nối được.",
+    "status": "active"
+  },
+  {
+    "id": "Q97625",
+    "chapter": 6,
+    "question": "Biểu thức nào trả giá trị duy nhất của phong_ban dưới dạng mảng?",
+    "choices": {
+      "A": "df['phong_ban'].isin(df['phong_ban'])",
+      "B": "df['phong_ban'].value_counts().index",
+      "C": "df['phong_ban'].drop_duplicates()",
+      "D": "df['phong_ban'].unique()"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "unique() trả một mảng hoặc ExtensionArray tùy kiểu. drop_duplicates() trả Series, còn .index trả đối tượng chỉ mục.",
+    "status": "active"
+  },
+  {
+    "id": "Q97626",
+    "chapter": 6,
+    "question": "stock_prices có cột Price và chỉ mục (Ma CP, Ngay). VPB có 2 hàng ở 2 ngày. stock_prices.loc['VPB'] cho gì?",
+    "choices": {
+      "A": "DataFrame 2 hàng, cột Price, chỉ mục Ngay.",
+      "B": "Series 2 giá trị giá, chỉ mục Ngay.",
+      "C": "DataFrame 2 hàng, chỉ mục vẫn có hai cấp.",
+      "D": "KeyError vì thiếu nhãn Ngay."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Khóa VPB chọn một lát theo cấp ngoài và pandas bỏ cấp đã chọn khỏi chỉ mục kết quả.",
+    "status": "active"
+  },
+  {
+    "id": "Q97627",
+    "chapter": 6,
+    "question": "p và q có cùng cột sl. Gọi p.join(q) mà không đặt hậu tố có kết quả gì?",
+    "choices": {
+      "A": "ValueError vì trùng tên cột.",
+      "B": "Tự đổi tên thành sl_x và sl_y.",
+      "C": "Giữ hai cột cùng tên sl.",
+      "D": "Cột của q thay cột p."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "DataFrame.join() yêu cầu chỉ định lsuffix hoặc rsuffix khi tên cột chồng nhau.",
+    "status": "active"
+  },
+  {
+    "id": "Q97628",
+    "chapter": 6,
+    "question": "gia_chinh có SP01 = 100 và SP02 = NaN. gia_du_phong có SP01 = 90 và SP02 = 200. combine_first() cho giá nào?",
+    "choices": {
+      "A": "100 và 200",
+      "B": "100 và NaN",
+      "C": "90 và 200",
+      "D": "190 và 200"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Giá đã biết của bảng chính được giữ. Chỉ ô SP02 còn thiếu mới lấy từ bảng dự phòng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97629",
+    "chapter": 6,
+    "question": "Tham số nào trong reset_index() bỏ chỉ mục cũ thay vì chuyển thành cột?",
+    "choices": {
+      "A": "level=0",
+      "B": "inplace=True",
+      "C": "drop=True",
+      "D": "drop_index()"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "drop=True bỏ nhãn chỉ mục cũ. inplace chỉ quyết định thao tác có cập nhật bảng tại chỗ hay không.",
+    "status": "active"
+  },
+  {
+    "id": "Q97630",
+    "chapter": 6,
+    "question": "Sau khi đặt chỉ mục stock_prices theo ['Ma CP', 'Ngay'], stock_prices.loc['VPB'] trả gì?",
+    "choices": {
+      "A": "KeyError vì VPB không phải tên cột.",
+      "B": "Các hàng của VPB với Ngay là chỉ mục.",
+      "C": "Toàn bộ bảng, VPB được đưa lên đầu.",
+      "D": "Giá trung bình các cột số."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "loc dùng VPB làm nhãn ở cấp Ma CP và giữ ngày làm nhãn cho từng hàng được chọn.",
+    "status": "active"
+  },
+  {
+    "id": "Q97631",
+    "chapter": 6,
+    "question": "d có chỉ mục (Ma CP, Ngay). Lệnh nào đưa Ngay lên cấp ngoài và xếp tăng theo ngày, rồi theo mã?",
+    "choices": {
+      "A": "d.swaplevel(0, 1).sort_index(level='Ngay', sort_remaining=False)",
+      "B": "d.swaplevel(0, 1).sort_index(level=['Ma CP', 'Ngay'])",
+      "C": "d.swaplevel(0, 1).sort_index(level=['Ngay', 'Ma CP'])",
+      "D": "d.sort_index(level=['Ma CP', 'Ngay']).swaplevel(0, 1)"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "swaplevel chỉ đổi cấp. sort_index theo danh sách Ngay trước, Ma CP sau mới cho thứ tự yêu cầu.",
+    "status": "active"
+  },
+  {
+    "id": "Q97632",
+    "chapter": 6,
+    "question": "df có hàng theo sinh viên và cột hai cấp (Score, môn học). Chỉ mục hàng sau df.stack(level=1, future_stack=True) gồm gì?",
+    "choices": {
+      "A": "Chỉ môn học.",
+      "B": "Sinh viên, môn học và điểm.",
+      "C": "Chỉ sinh viên.",
+      "D": "Sinh viên và môn học."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "stack giữ cấp sinh viên và bổ sung cấp môn học từ cột. Giá trị điểm vẫn nằm trong dữ liệu.",
+    "status": "active"
+  },
+  {
+    "id": "Q97633",
+    "chapter": 6,
+    "question": "hn có 4 cột product, quantity, amount, branch. dn có thêm note. pd.concat([hn, dn], join='inner') theo hàng cho gì?",
+    "choices": {
+      "A": "5 cột với note thiếu ở hn.",
+      "B": "4 cột chung, hàng nối tiếp nhau.",
+      "C": "9 cột đặt cạnh nhau.",
+      "D": "Lỗi vì số cột khác nhau."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "join='inner' giữ giao các nhãn cột khi nối theo hàng. Cột note chỉ xuất hiện ở dn nên bị bỏ.",
+    "status": "active"
+  },
+  {
+    "id": "Q97634",
+    "chapter": 6,
+    "question": "Bảng doanh thu dạng dài không có giá trị thiếu. Sau pivot, ô (Đà Nẵng, T3) là NaN. Điều đó cho biết gì?",
+    "choices": {
+      "A": "pivot gặp lỗi cần dùng melt.",
+      "B": "Doanh thu bằng 0 bị đổi thành NaN.",
+      "C": "Nhiều bản ghi trùng đã bị bỏ.",
+      "D": "Không có bản ghi cho cặp Đà Nẵng–T3."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Pivot tạo lưới thành phố–tháng. Một tổ hợp không có ở nguồn để lại ô trống. Các khóa trùng có thể làm pivot báo lỗi.",
+    "status": "active"
+  },
+  {
+    "id": "Q97635",
+    "chapter": 6,
+    "question": "Lệnh nào nối hàng của df2 sau df1 và đánh lại chỉ mục từ 0?",
+    "choices": {
+      "A": "pd.concat([df1, df2], reset_index=True)",
+      "B": "pd.concat([df1, df2]).sort_index()",
+      "C": "pd.concat([df1, df2], ignore_index=True)",
+      "D": "pd.concat([df1, df2], axis=0)"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "ignore_index=True bỏ nhãn cũ trên trục nối và gán lại thành 0, 1, 2, ...",
+    "status": "active"
+  },
+  {
+    "id": "Q97636",
+    "chapter": 6,
+    "question": "Sau df.pivot(index='Employee', columns='Date', values='Hours'), chữ Date hiển thị ở phần tiêu đề có nghĩa gì?",
+    "choices": {
+      "A": "Tên của chỉ mục cột.",
+      "B": "Tên của chỉ mục hàng.",
+      "C": "Cột phụ đếm ngày.",
+      "D": "Một cột dữ liệu chứa ngày."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Các ngày cụ thể trở thành nhãn cột. Tên chung của trục cột là Date, từ đối số columns.",
+    "status": "active"
+  },
+  {
+    "id": "Q97637",
+    "chapter": 6,
+    "question": "Cột credit_score kiểu int64 của NumPy xuất hiện NaN sau concat theo cột. Vì sao chuyển sang float64?",
+    "choices": {
+      "A": "Outer join yêu cầu mọi cột số dùng float.",
+      "B": "concat luôn chuyển số nguyên thành float.",
+      "C": "int64 của NumPy không biểu diễn NaN, float64 biểu diễn được.",
+      "D": "Pandas chia các điểm cho 1."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Kiểu int64 của NumPy không có giá trị thiếu. Có thể dùng kiểu số nguyên nullable Int64 của pandas nếu cần giữ số nguyên.",
+    "status": "active"
+  },
+  {
+    "id": "Q97638",
+    "chapter": 6,
+    "question": "Trong pivot(index='Employee', columns='Date', values='Hours'), values='Hours' dùng để làm gì?",
+    "choices": {
+      "A": "Cung cấp nhãn hàng.",
+      "B": "Cung cấp giá trị cho các ô.",
+      "C": "Cung cấp nhãn cột.",
+      "D": "Chọn hàm tổng hợp."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mỗi ô chứa số giờ của cặp Employee và Date tương ứng. Hàm tổng hợp dùng trong pivot_table(), qua aggfunc.",
+    "status": "active"
+  },
+  {
+    "id": "Q97639",
+    "chapter": 6,
+    "question": "Với các phiên bản pandas có hỗ trợ level trong sum() hoặc mean(), level có vai trò gì?",
+    "choices": {
+      "A": "Chọn hàng bắt đầu.",
+      "B": "Giới hạn số hàng được xét.",
+      "C": "Chọn cấp chỉ mục dùng để nhóm khi tính thống kê.",
+      "D": "Chọn số chữ số thập phân."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Lệnh kiểu cũ nhóm theo cấp chỉ mục. Với các phiên bản mới, dùng df.groupby(level=...).sum() hoặc mean().",
+    "status": "active"
+  },
+  {
+    "id": "Q97640",
+    "chapter": 6,
+    "question": "Lệnh nào tính tổng doanh_so theo phong_ban và trả về phong_ban dưới dạng cột thường?",
+    "choices": {
+      "A": "df.groupby('phong_ban')['doanh_so'].sum().to_frame()",
+      "B": "df.groupby('phong_ban')['doanh_so'].sum().reset_index()",
+      "C": "df.groupby('phong_ban')['doanh_so'].transform('sum')",
+      "D": "df[['phong_ban', 'doanh_so']].groupby('phong_ban').sum()"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "sum() theo nhóm trả chỉ mục phong_ban. reset_index() chuyển chỉ mục nhóm trở lại cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97641",
+    "chapter": 6,
+    "question": "stock_prices có chỉ mục (Ma CP, Ngay). swaplevel(0, 1) trả về gì?",
+    "choices": {
+      "A": "Biến cả hai cấp thành cột.",
+      "B": "Đưa mã cổ phiếu thành nhãn cột.",
+      "C": "Giữ cấp cũ và sắp theo ngày.",
+      "D": "Đổi vị trí hai cấp chỉ mục, giữ thứ tự hàng."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Phép đổi cấp chỉ thay cấu trúc nhãn. Muốn sắp xếp theo thứ tự mới, dùng sort_index() riêng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97642",
+    "chapter": 6,
+    "question": "q1 và q2 có cùng các cột ma_cua_hang và doanh_thu. Lệnh nào nối các hàng q2 sau q1?",
+    "choices": {
+      "A": "pd.concat([q1, q2], axis=1)",
+      "B": "pd.concat([q1, q2], axis=0)",
+      "C": "q1.merge(q2, on='doanh_thu')",
+      "D": "q1.combine_first(q2)"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "axis=0 là trục hàng, nên các bảng được xếp dọc theo thứ tự truyền vào.",
+    "status": "active"
+  },
+  {
+    "id": "Q97643",
+    "chapter": 6,
+    "question": "Phát biểu nào về hiệu năng tra cứu trong pandas là sai?",
+    "choices": {
+      "A": "Tạo chỉ mục có thể dùng lại cho nhiều lượt tra cứu.",
+      "B": "Pandas có thể dùng cấu trúc chỉ mục để tìm theo nhãn.",
+      "C": "Tạo chỉ mục để tra một lần luôn nhanh hơn lọc boolean.",
+      "D": "Tạo mặt nạ boolean xét từng giá trị trong cột."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Tạo và có thể sắp xếp chỉ mục cũng có chi phí. Tra một lần không bảo đảm bù được chi phí đó.",
+    "status": "active"
+  },
+  {
+    "id": "Q97644",
+    "chapter": 6,
+    "question": "Muốn giữ toàn bộ khach_hang và để số liệu giao dịch là NaN khi khách chưa giao dịch, dùng lệnh nào?",
+    "choices": {
+      "A": "giao_dich.merge(khach_hang, on='ma_kh', how='left')",
+      "B": "khach_hang.merge(giao_dich, on='ma_kh', how='inner')",
+      "C": "khach_hang.merge(giao_dich, on='ma_kh', how='right')",
+      "D": "khach_hang.merge(giao_dich, on='ma_kh', how='left')"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Bảng khách đứng trái nên left join giữ đủ mã khách. Những mã không khớp bên phải có cột giao dịch thiếu.",
+    "status": "active"
+  },
+  {
+    "id": "Q97645",
+    "chapter": 6,
+    "question": "Mỗi hàng của pivot(index='Employee', columns='Date', values='Hours') đại diện cho gì?",
+    "choices": {
+      "A": "Một tuần làm việc.",
+      "B": "Một ngày làm việc.",
+      "C": "Một cặp nhân viên và ngày.",
+      "D": "Một nhân viên với số giờ theo từng ngày."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "index xác định một nhãn hàng cho mỗi Employee, còn Date cung cấp các cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97646",
+    "chapter": 6,
+    "question": "Giá trị how nào trong pandas.merge() chỉ giữ khóa xuất hiện ở cả hai bảng?",
+    "choices": {
+      "A": "right",
+      "B": "left",
+      "C": "outer",
+      "D": "inner"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Inner join giữ giao các khóa. Số dòng cho một khóa còn tùy số bản ghi khớp ở mỗi bảng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97647",
+    "chapter": 6,
+    "question": "df.set_index(['Channel', 'Region']) tạo cấp chỉ mục 0 từ cột nào?",
+    "choices": {
+      "A": "Không có cấp 0.",
+      "B": "Channel.",
+      "C": "Region.",
+      "D": "Tự chọn cột ít giá trị hơn."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Cấp chỉ mục theo thứ tự danh sách truyền vào. Channel là phần tử đầu và trở thành cấp ngoài.",
+    "status": "active"
+  },
+  {
+    "id": "Q97648",
+    "chapter": 6,
+    "question": "df1 có chỉ mục (Product, Year, Quarter). Lệnh nào đưa Year và Quarter lên cột và điền 0 vào ô mới thiếu?",
+    "choices": {
+      "A": "df1.unstack(['Year', 'Quarter'], fill_value=0)",
+      "B": "df1.unstack(['Year', 'Quarter']).dropna()",
+      "C": "df1.unstack(['Year', 'Quarter'], nan=0)",
+      "D": "df1.unstack(['Year', 'Quarter'], replace=0)"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "unstack nhận danh sách cấp để đưa lên cột. fill_value đặt giá trị cho khoảng trống do thiếu tổ hợp.",
+    "status": "active"
+  },
+  {
+    "id": "Q97649",
+    "chapter": 6,
+    "question": "Khi gọi pd.concat([df1, df2], axis=1), pandas kết hợp hai bảng theo cách nào?",
+    "choices": {
+      "A": "Đặt các cột cạnh nhau.",
+      "B": "Xếp hàng nối tiếp.",
+      "C": "Tạo mảng ba chiều.",
+      "D": "Ghép theo một cột khóa."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "axis=1 là trục cột. Các hàng được căn chỉnh theo nhãn chỉ mục, mặc định lấy hợp nhãn.",
+    "status": "active"
+  },
+  {
+    "id": "Q97650",
+    "chapter": 6,
+    "question": "df1.join(df2) mặc định ghép theo khóa và kiểu nào khi không trùng tên cột?",
+    "choices": {
+      "A": "Chỉ mục hàng, outer.",
+      "B": "Chỉ mục hàng, left.",
+      "C": "Cột đầu tiên, inner.",
+      "D": "Cột đầu tiên, left."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "join() mặc định dùng chỉ mục của hai bảng làm khóa và giữ toàn bộ chỉ mục của bảng gọi hàm.",
+    "status": "active"
+  },
+  {
+    "id": "Q97651",
+    "chapter": 6,
+    "question": "dt có chỉ mục (Vung, CuaHang, Thang), cột DoanhThu. Lệnh nào lấy tổng từng vùng rồi xếp theo tổng giảm dần?",
+    "choices": {
+      "A": "dt.sort_index(level='Vung', ascending=False).groupby(level='Vung').sum()",
+      "B": "dt.sort_values('DoanhThu', ascending=False).groupby(level='Vung').head(1)",
+      "C": "dt.groupby(level='Vung').sum().sort_values('DoanhThu', ascending=False)",
+      "D": "dt.groupby(level='Vung').mean().sort_values('DoanhThu', ascending=False)"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Phải tính tổng từng vùng trước, rồi dùng sort_values trên cột tổng để xếp giảm.",
+    "status": "active"
+  },
+  {
+    "id": "Q97652",
+    "chapter": 6,
+    "question": "df1 có chỉ mục (Region, Channel, Year, Quarter). df1.xs('Q1', level='Quarter') giữ các cấp nào?",
+    "choices": {
+      "A": "Region, Channel, Year, Quarter.",
+      "B": "Chỉ Quarter.",
+      "C": "Region, Channel, Year.",
+      "D": "Channel, Year, Quarter."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mặc định drop_level=True, nên cấp Quarter được chọn và sau đó bị bỏ khỏi chỉ mục kết quả.",
+    "status": "active"
+  },
+  {
+    "id": "Q97653",
+    "chapter": 6,
+    "question": "df1.combine_first(df2) làm gì với giá trị thiếu?",
+    "choices": {
+      "A": "Gộp và luôn giữ mọi ô thiếu.",
+      "B": "Nối ngang rồi bỏ cột thiếu.",
+      "C": "Chỉ giữ các hàng đầy đủ ở cả hai.",
+      "D": "Điền ô còn thiếu của df1 bằng giá trị tương ứng trong df2."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Dữ liệu đã biết của df1 được ưu tiên. Kết quả căn theo nhãn và có thể bổ sung nhãn chỉ có trong df2.",
+    "status": "active"
+  },
+  {
+    "id": "Q97654",
+    "chapter": 6,
+    "question": "Lệnh nào sắp xếp df theo nhãn chỉ mục?",
+    "choices": {
+      "A": "df.sort_index()",
+      "B": "df.sort_values()",
+      "C": "df.index.sort()",
+      "D": "df.reindex()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "sort_index() mặc định sắp xếp theo nhãn hàng. sort_values() sắp theo giá trị của cột được chỉ định.",
+    "status": "active"
+  },
+  {
+    "id": "Q97655",
+    "chapter": 6,
+    "question": "K1 có hạn mức 50 triệu và 4 đơn hàng. Inner join theo mã khách rồi cộng hạn mức qua bốn hàng K1 cho bao nhiêu?",
+    "choices": {
+      "A": "12,5 triệu",
+      "B": "250 triệu",
+      "C": "200 triệu",
+      "D": "50 triệu"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Hạn mức 50 triệu bị lặp trên từng dòng đơn hàng. Tổng sau ghép là 4 × 50 = 200 triệu.",
+    "status": "active"
+  },
+  {
+    "id": "Q97656",
+    "chapter": 6,
+    "question": "pivot_table() thường dùng làm gì?",
+    "choices": {
+      "A": "Sắp hàng theo cột.",
+      "B": "Từ dạng dài tạo bảng tổng hợp dạng rộng.",
+      "C": "Từ dạng rộng trải sang dạng dài.",
+      "D": "Chuẩn hóa thang đo."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "pivot_table() có thể tổng hợp nhiều hàng chung một tổ hợp bằng aggfunc, rồi trải kết quả qua các cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97657",
+    "chapter": 6,
+    "question": "Nếu nhiều nguồn chứa cùng các giao dịch, nối dọc mà không kiểm tra sẽ gây rủi ro trực tiếp nào?",
+    "choices": {
+      "A": "Đếm một giao dịch nhiều lần khi tính tổng.",
+      "B": "Chỉ tăng dung lượng lưu trữ.",
+      "C": "Tự đổi đơn vị đo.",
+      "D": "Tự bỏ khóa định danh."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Các giao dịch lặp lại sẽ xuất hiện ở nhiều hàng. Cần kiểm tra khóa và quy tắc loại trùng trước khi tổng hợp.",
+    "status": "active"
+  },
+  {
+    "id": "Q97658",
+    "chapter": 6,
+    "question": "CPI có một hàng mỗi nước, các cột 2020–2024. Cần bảng gồm QuocGia, Nam, CPI để vẽ. Chọn cách nào?",
+    "choices": {
+      "A": "pivot_table() để giữ mỗi năm một cột.",
+      "B": "drop_duplicates() theo QuocGia.",
+      "C": "sort_values() rồi đổi tên các cột năm.",
+      "D": "melt() với QuocGia làm định danh, nhãn năm thành Nam, số liệu thành CPI."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "melt trải các cột năm thành nhiều hàng quốc gia–năm, thuận tiện để nhóm đường theo quốc gia.",
+    "status": "active"
+  },
+  {
+    "id": "Q97659",
+    "chapter": 6,
+    "question": "Đặc điểm của bảng dài trong so sánh với bảng rộng cùng dữ liệu là gì?",
+    "choices": {
+      "A": "Chỉ có giá trị số.",
+      "B": "Nhiều cột hơn và ít hàng hơn.",
+      "C": "Nhiều hàng hơn, cột phân loại mô tả kỳ hoặc hạng mục.",
+      "D": "Mỗi quan sát là một cột."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Thông tin vốn nằm ở các cột riêng được biểu diễn thành giá trị trong một cột, tạo thêm hàng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97660",
+    "chapter": 6,
+    "question": "df1 có bốn cấp Region, Channel, Year, Quarter và các tên chưa dùng làm cột. reset_index() mặc định cho gì?",
+    "choices": {
+      "A": "Gộp bốn cấp thành một cột giữ làm chỉ mục.",
+      "B": "Đổi thứ tự bốn cấp.",
+      "C": "Thêm bốn cột thường và dùng chỉ mục hàng mặc định.",
+      "D": "Bỏ bốn cấp khỏi bảng."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mỗi cấp chỉ mục được chuyển thành một cột. Muốn xóa thông tin thay vì giữ thành cột, dùng drop=True.",
+    "status": "active"
+  },
+  {
+    "id": "Q97661",
+    "chapter": 6,
+    "question": "khach_hang có KH01–KH05. giao_dich có KH02, KH04, KH09, mỗi khóa duy nhất. merge(..., on='ma_kh') mặc định trả mấy hàng?",
+    "choices": {
+      "A": "5",
+      "B": "2",
+      "C": "3",
+      "D": "0"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mặc định là inner. Hai khóa chung KH02 và KH04 mỗi khóa cho một hàng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97662",
+    "chapter": 6,
+    "question": "stock_prices có 3 mã cổ phiếu, mỗi mã 2 ngày. stock_prices.groupby(level=0)['Price'].agg(['min', 'max']).shape là gì?",
+    "choices": {
+      "A": "(2, 3)",
+      "B": "(3, 2)",
+      "C": "(3, 8)",
+      "D": "(6, 2)"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mỗi mã có một hàng tổng hợp. Hai hàm min và max tạo hai cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97663",
+    "chapter": 6,
+    "question": "Ba bảng doanh số dùng chỉ mục mặc định bắt đầu từ 0. pd.concat([...], axis=0) mặc định làm gì với chỉ mục?",
+    "choices": {
+      "A": "Báo lỗi vì nhãn bị trùng.",
+      "B": "Đánh lại liên tục từ 0.",
+      "C": "Giữ các nhãn gốc, nên 0 lặp lại.",
+      "D": "Tạo hai cấp đại lý và nhãn gốc."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mặc định không đặt ignore_index hay keys, nên nhãn gốc được giữ dù trùng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97664",
+    "chapter": 6,
+    "question": "Bảng có 4 cửa hàng và 6 cột tháng, trong đó 3 ô NaN. melt cả 6 tháng và giữ mã cửa hàng cho bao nhiêu hàng?",
+    "choices": {
+      "A": "24",
+      "B": "18",
+      "C": "21",
+      "D": "12"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "melt tạo một hàng cho mỗi cặp cửa hàng–tháng và giữ cả ô NaN. Có 4 × 6 = 24 cặp.",
+    "status": "active"
+  },
+  {
+    "id": "Q97665",
+    "chapter": 6,
+    "question": "MultiIndex tổ chức nhãn trên một trục DataFrame như thế nào?",
+    "choices": {
+      "A": "Đánh lại toàn bộ nhãn tuần tự.",
+      "B": "Buộc tất cả nhãn thành số nguyên.",
+      "C": "Luôn giới hạn đúng hai cấp.",
+      "D": "Tổ chức nhãn thành nhiều cấp trên cùng trục."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Một nhãn có thể là tổ hợp như (MaCP, Ngay). Có thể truy vấn theo cả tổ hợp hoặc chỉ một cấp.",
+    "status": "active"
+  },
+  {
+    "id": "Q97666",
+    "chapter": 6,
+    "question": "Ba bảng mỗi bảng có chỉ mục 0 và 1. Dùng đối số nào trong concat theo hàng để được chỉ mục 0 đến 5?",
+    "choices": {
+      "A": "keys=['A', 'B', 'C']",
+      "B": "verify_integrity=True",
+      "C": "ignore_index=True",
+      "D": "join='inner'"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "ignore_index=True bỏ nhãn hàng cũ và tạo dãy chỉ mục cho cả sáu hàng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97667",
+    "chapter": 6,
+    "question": "Khi left join train với features, vì sao đếm NaN trong MarkDown1 có thể ước tính thừa số hàng không khớp và cách đếm nào đúng?",
+    "choices": {
+      "A": "Số 0 bị đổi thành NaN, hãy điền 0 và đếm.",
+      "B": "Left join giữ hàng chỉ có trong features, hãy đếm right_only.",
+      "C": "Hãy xóa khóa trùng ở train rồi đếm ô NaN.",
+      "D": "Một hàng khớp vẫn có thể thiếu MarkDown1. Dùng indicator=True và đếm left_only."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "indicator đánh dấu hàng dựa trên trạng thái khớp khóa, tách việc không khớp khỏi việc cột dữ liệu vốn bị thiếu.",
+    "status": "active"
+  },
+  {
+    "id": "Q97668",
+    "chapter": 6,
+    "question": "Quy trình nào giúp xác nhận khóa và kiểu ghép trước khi merge(), rồi kiểm tra kết quả trước khi tính tổng?",
+    "choices": {
+      "A": "Chọn how, ghép, kiểm tra khóa, kiểm tra kết quả, tính tổng.",
+      "B": "Kiểm tra khóa, chọn how, ghép, tính tổng, kiểm tra kết quả.",
+      "C": "Kiểm tra khóa, ghép, chọn how, kiểm tra kết quả, tính tổng.",
+      "D": "Kiểm tra khóa, chọn how, ghép, kiểm tra kết quả, tính tổng."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Xác minh tính duy nhất và định dạng khóa, rồi chọn kiểu join. Sau ghép, kiểm tra số hàng và bản ghi thiếu trước khi thống kê.",
+    "status": "active"
+  },
+  {
+    "id": "Q97669",
+    "chapter": 6,
+    "question": "df_moi = df.set_index(['Region', 'Channel', 'Year', 'Quarter']) mặc định xử lý bốn cột thế nào?",
+    "choices": {
+      "A": "Chỉ Region thành chỉ mục.",
+      "B": "Cả bốn thành bốn cấp chỉ mục và không còn là cột thường.",
+      "C": "Cả bốn vừa thành chỉ mục vừa giữ làm cột thường.",
+      "D": "Báo lỗi vì chỉ nhận tối đa hai cột."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Các cấp theo thứ tự danh sách. Vì drop=True mặc định nên pandas rút các cột đó khỏi phần dữ liệu.",
+    "status": "active"
+  },
+  {
+    "id": "Q97670",
+    "chapter": 6,
+    "question": "pivot() của DataFrame thường chuyển cấu trúc bảng thế nào?",
+    "choices": {
+      "A": "Rộng sang dài.",
+      "B": "Đổi kiểu dữ liệu các cột.",
+      "C": "Đưa các cột thành nhiều cấp hàng.",
+      "D": "Dài sang rộng."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Các giá trị của cột columns trở thành các nhãn cột mới. Để đảo lại, thường dùng melt().",
+    "status": "active"
+  },
+  {
+    "id": "Q97671",
+    "chapter": 6,
+    "question": "Mười hai DataFrame tháng có cùng cột ngay, ma_sp, so_luong, doanh_thu. Cách nào giữ tất cả dòng để tạo bảng năm?",
+    "choices": {
+      "A": "merge() từng bảng trên ngay, ma_sp.",
+      "B": "pd.concat(danh_sach_bang, ignore_index=True)",
+      "C": "pd.concat(danh_sach_bang, axis=1)",
+      "D": "join() từng bảng theo chỉ mục."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Nối dọc giữ toàn bộ các dòng tháng. ignore_index đánh lại nhãn hàng của cả bảng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97672",
+    "chapter": 6,
+    "question": "customers có cột code, orders có customer_code. Lệnh nào giữ tất cả khách kể cả chưa có đơn?",
+    "choices": {
+      "A": "pd.merge(customers, orders, left_on='code', right_on='customer_code', how='left')",
+      "B": "pd.merge(customers, orders, left_on='code', right_on='customer_code', how='inner')",
+      "C": "pd.merge(orders, customers, left_on='customer_code', right_on='code', how='left')",
+      "D": "pd.merge(customers, orders, left_on='code', right_on='customer_code', how='right')"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Đặt danh sách khách bên trái và chọn how='left'. left_on, right_on ghép hai cột khóa có tên khác nhau.",
+    "status": "active"
+  },
+  {
+    "id": "Q97673",
+    "chapter": 6,
+    "question": "orders có cột customer_code. customers dùng mã khách làm chỉ mục. Lệnh nào chọn đúng hai khóa này?",
+    "choices": {
+      "A": "pd.merge(orders, customers, left_index=True, right_index=True)",
+      "B": "pd.merge(orders, customers, left_on='customer_code', right_index=True)",
+      "C": "pd.merge(orders, customers, left_on='customer_code', right_on='customer_code')",
+      "D": "pd.merge(orders, customers, left_index=True, right_on='customer_code')"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "left_on lấy cột khóa ở orders, còn right_index=True dùng nhãn chỉ mục của customers.",
+    "status": "active"
+  },
+  {
+    "id": "Q97674",
+    "chapter": 6,
+    "question": "all_sales_indexed có chỉ mục (branch, product). Vì sao groupby('product')['quantity'].sum() vẫn chạy?",
+    "choices": {
+      "A": "groupby tự đưa product trở thành cột.",
+      "B": "set_index mặc định giữ thêm cột product.",
+      "C": "groupby có thể dùng tên cấp chỉ mục làm khóa nhóm.",
+      "D": "groupby bỏ qua product."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "product là tên một cấp có thể phân giải làm khóa. Có thể viết rõ groupby(level='product').",
+    "status": "active"
+  },
+  {
+    "id": "Q97675",
+    "chapter": 6,
+    "question": "Tham số level của df.xs() có vai trò gì?",
+    "choices": {
+      "A": "Sắp xếp lại các cấp.",
+      "B": "Chỉ định cấp MultiIndex chứa nhãn cần chọn.",
+      "C": "Giới hạn số hàng kết quả.",
+      "D": "Đổi cột thường thành cấp chỉ mục."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "level giúp chọn một lát trên cấp cụ thể, chẳng hạn df.xs(2025, level='Year').",
+    "status": "active"
+  },
+  {
+    "id": "Q97676",
+    "chapter": 6,
+    "question": "dt có cột Region và Revenue. North xuất hiện hai hàng. dt.set_index('Region').loc['North'] trả gì?",
+    "choices": {
+      "A": "Series chỉ chứa hàng North đầu.",
+      "B": "KeyError vì nhãn trùng.",
+      "C": "Số tổng doanh thu North.",
+      "D": "DataFrame chứa cả hai hàng North."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "loc chọn theo nhãn, nên nếu nhãn truy vấn khớp nhiều hàng thì trả các hàng tương ứng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97677",
+    "chapter": 6,
+    "question": "Cần đưa số đơn và tổng tiền từng khách vào customers, giữ mỗi khách một dòng kể cả chưa có đơn. Chọn cách nào?",
+    "choices": {
+      "A": "Tổng hợp đơn rồi inner join.",
+      "B": "Right join rồi lấy hàng cuối mỗi khách.",
+      "C": "Tổng hợp orders theo khách rồi left join từ customers.",
+      "D": "Left join trực tiếp rồi lấy hàng đầu mỗi khách."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Tổng hợp trước tạo tối đa một hàng đơn theo khóa khách; left join giữ khách không có đơn.",
+    "status": "active"
+  },
+  {
+    "id": "Q97678",
+    "chapter": 6,
+    "question": "Bảng rộng khác bảng dài của cùng dữ liệu thế nào?",
+    "choices": {
+      "A": "Thông tin theo kỳ hoặc hạng mục trải qua nhiều cột hơn.",
+      "B": "Chỉ chứa dữ liệu dạng số.",
+      "C": "Mỗi quan sát luôn là một cột riêng.",
+      "D": "Các kỳ được ghi thành nhiều hàng trong cùng một cột."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Các kỳ thường là nhãn cột ở bảng rộng. Một hàng có thể giữ doanh số T1, T2 và T3 của cùng cửa hàng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97679",
+    "chapter": 6,
+    "question": "orders có 4 hàng, customers có chỉ mục mã khách duy nhất. Gộp mặc định bằng left_on và right_index=True còn 3 hàng. Cách kiểm tra hợp lý là gì?",
+    "choices": {
+      "A": "Đơn có mã trùng bị loại, nên chạy drop_duplicates.",
+      "B": "right_index luôn bỏ đơn đầu tiên.",
+      "C": "Có một đơn không khớp mã khách. Left join với indicator=True và tìm left_only.",
+      "D": "Các cột trùng tên làm mất một hàng."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Inner join mặc định bỏ đơn thiếu khóa khớp. Do mã phía phải duy nhất, một đơn khớp không thể sinh nhiều hàng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97680",
+    "chapter": 6,
+    "question": "Thêm số liệu một tháng cho các cửa hàng hiện có. Bảng rộng dùng tháng làm cột, bảng dài có cột Thang. Mỗi bảng phải thêm gì?",
+    "choices": {
+      "A": "Cả hai thêm cột.",
+      "B": "Bảng rộng thêm hàng, bảng dài thêm cột.",
+      "C": "Bảng rộng thêm cột, bảng dài thêm hàng.",
+      "D": "Cả hai chỉ thêm hàng."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Bảng rộng cần cột tháng mới. Bảng dài giữ cấu trúc cột và thêm một dòng cho mỗi cửa hàng được ghi nhận.",
+    "status": "active"
+  },
+  {
+    "id": "Q97681",
+    "chapter": 6,
+    "question": "Series có chỉ mục (chi_nhanh, thang) với (HN,T1), (HN,T2), (HCM,T1). unstack() tạo gì?",
+    "choices": {
+      "A": "Chỉ hàng HN.",
+      "B": "Hai hàng HN và HCM, hai cột T1 và T2, ô HCM–T2 là NaN.",
+      "C": "ValueError vì thiếu HCM–T2.",
+      "D": "Hai hàng và hai cột, ô HCM–T2 là 0."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "unstack chuyển cấp tháng thành trục cột. Tổ hợp không có ở nguồn cho ô NaN theo mặc định.",
+    "status": "active"
+  },
+  {
+    "id": "Q97682",
+    "chapter": 6,
+    "question": "purchases và favorites mỗi bảng có 2 dòng của Alice. Inner join theo customer cho mấy dòng của Alice?",
+    "choices": {
+      "A": "2",
+      "B": "4",
+      "C": "3",
+      "D": "1"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Khi khóa lặp ở hai bảng, mọi cặp dòng khớp đều xuất hiện. Có 2 × 2 = 4 cặp.",
+    "status": "active"
+  },
+  {
+    "id": "Q97683",
+    "chapter": 6,
+    "question": "orders có 3 đơn khách C001. favorites có 2 dòng C001. Vì sao tổng amount tăng sau left join theo customer?",
+    "choices": {
+      "A": "Mỗi đơn C001 xuất hiện hai lần vì có hai hàng khớp.",
+      "B": "Join cộng các dòng có amount là NaN.",
+      "C": "Join tự tính tổng theo khách rồi ghi vào từng dòng.",
+      "D": "Join cộng tiền từ favorites vào từng đơn."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Left join bảo toàn mọi đơn nhưng không bảo đảm đúng một hàng trên mỗi đơn nếu khóa bên phải lặp.",
+    "status": "active"
+  },
+  {
+    "id": "Q97684",
+    "chapter": 6,
+    "question": "Bảng doanh số có doanh_so luôn là số. Sau left join từ danh mục qua mã sản phẩm, SP03 và SP05 có doanh_so = NaN. Kết luận gì?",
+    "choices": {
+      "A": "Hai mã khớp nhưng doanh số bị chuyển sang mã khác.",
+      "B": "Hai mã có doanh số 0 và join đổi thành NaN.",
+      "C": "Hai mã tồn tại ở danh mục nhưng không khớp ở bảng doanh số.",
+      "D": "Hai mã khớp nhiều hàng nên các số bị xóa."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Nếu có hàng khớp thì doanh_so phải là số. NaN xuất hiện vì cột phía phải không có giá trị tương ứng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97685",
+    "chapter": 6,
+    "question": "C1, C2, C3 có hạn mức 1.000, 2.000, 500 và có lần lượt 3, 1, 0 đơn. Inner join orders và customers theo code rồi sum(limit) cho gì?",
+    "choices": {
+      "A": "3.000",
+      "B": "3.500",
+      "C": "5.000",
+      "D": "5.500"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "C1 đóng góp 3 × 1.000, C2 đóng góp 2.000 và C3 không có hàng khớp. Tổng là 5.000.",
+    "status": "active"
+  },
+  {
+    "id": "Q97686",
+    "chapter": 6,
+    "question": "Bảng có nhiều giao dịch mỗi cặp sản phẩm–tháng. Cần báo cáo mỗi sản phẩm một hàng, mỗi tháng một cột và ô là doanh số trung bình. Chọn cách nào?",
+    "choices": {
+      "A": "stack để ghép giao dịch trùng.",
+      "B": "melt để đưa tháng thành cột.",
+      "C": "pivot để tự cộng các giao dịch.",
+      "D": "pivot_table với aggfunc='mean'."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "pivot_table tổng hợp các giao dịch trong từng cặp bằng trung bình, rồi đặt tháng trên trục cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97687",
+    "chapter": 6,
+    "question": "Sau d = df.set_index(['Region', 'Channel', 'Year', 'Quarter']), d.index.names có gì?",
+    "choices": {
+      "A": "Channel, Quarter, Region, Year.",
+      "B": "Region, Channel, Year, Quarter.",
+      "C": "level_0, level_1, level_2, level_3.",
+      "D": "Bốn giá trị None."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Tên và thứ tự của các cấp đến từ danh sách cột đã truyền vào.",
+    "status": "active"
+  },
+  {
+    "id": "Q97688",
+    "chapter": 6,
+    "question": "pd.merge(df1, df2, on='khoa') mặc định dùng kiểu ghép nào?",
+    "choices": {
+      "A": "left",
+      "B": "inner",
+      "C": "outer",
+      "D": "right"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "how mặc định là inner, chỉ giữ các khóa xuất hiện ở cả hai bảng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97689",
+    "chapter": 6,
+    "question": "Gộp orders có thể lặp mã và customers phải duy nhất theo ma_kh, với orders đứng trước. validate nào báo lỗi nếu mã ở customers trùng?",
+    "choices": {
+      "A": "many_to_one",
+      "B": "one_to_one",
+      "C": "one_to_many",
+      "D": "many_to_many"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "many_to_one cho phép lặp bên trái và kiểm tra tính duy nhất bên phải.",
+    "status": "active"
+  },
+  {
+    "id": "Q97690",
+    "chapter": 6,
+    "question": "Series tong có chỉ mục vung. Lệnh nào chuyển nó thành DataFrame gồm vung và tong_dt?",
+    "choices": {
+      "A": "tong.reset_index(columns=['vung', 'tong_dt'])",
+      "B": "tong.to_frame().stack()",
+      "C": "tong.reset_index(drop=True)",
+      "D": "tong.reset_index(name='tong_dt')"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "reset_index giữ nhãn vung dưới dạng cột. name đặt tên cho cột giá trị của Series.",
+    "status": "active"
+  },
+  {
+    "id": "Q97691",
+    "chapter": 6,
+    "question": "ban_hang_q1 có ma_sp và doanh_thu. ban_hang_q2 thêm chiet_khau. pd.concat([ban_hang_q1, ban_hang_q2]) mặc định cho gì?",
+    "choices": {
+      "A": "3 cột, chiet_khau bằng 0 ở quý 1.",
+      "B": "ValueError vì số cột khác nhau.",
+      "C": "2 cột chung.",
+      "D": "3 cột, chiet_khau là NaN ở quý 1."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Nối theo hàng lấy hợp các cột. Quý 1 không có chiet_khau nên các hàng tương ứng nhận NaN.",
+    "status": "active"
+  },
+  {
+    "id": "Q97692",
+    "chapter": 6,
+    "question": "Sau khi chuyển một cấp nhãn cột thành cấp hàng bằng stack(), phương thức nào thực hiện thao tác ngược?",
+    "choices": {
+      "A": "unstack()",
+      "B": "melt()",
+      "C": "pivot()",
+      "D": "explode()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "unstack đưa một cấp chỉ mục hàng lên trục cột. Cần chọn đúng cấp để khôi phục cách bố trí mong muốn.",
+    "status": "active"
+  },
+  {
+    "id": "Q97693",
+    "chapter": 6,
+    "question": "df_long có City, Month, NBOrders. Cần hàng theo City, cột theo Month và số đơn trong các ô. Lệnh nào đúng?",
+    "choices": {
+      "A": "df_long.pivot(index='Month', columns='City', values='NBOrders')",
+      "B": "df_long.pivot(index='City', columns='Month', values='NBOrders')",
+      "C": "df_long.pivot(index='City', columns='NBOrders', values='Month')",
+      "D": "df_long.pivot(index='Month', columns='NBOrders', values='City')"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "index lấy nhãn hàng, columns lấy nhãn cột và values chọn dữ liệu điền vào các ô.",
+    "status": "active"
+  },
+  {
+    "id": "Q97694",
+    "chapter": 6,
+    "question": "df1 có chỉ mục nhiều cấp, trong đó Year chứa số nguyên 2024 và 2025. Lệnh nào chọn mọi hàng của năm 2025?",
+    "choices": {
+      "A": "df1.xs('2025', level='Year')",
+      "B": "df1.loc[(slice(None), 2025), :]",
+      "C": "df1.xs(2025, level='Year')",
+      "D": "df1.xs(2025, level='Region')"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "xs chọn trực tiếp nhãn số nguyên 2025 ở cấp Year. Chuỗi '2025' khác nhãn 2025.",
+    "status": "active"
+  },
+  {
+    "id": "Q97695",
+    "chapter": 6,
+    "question": "Series giá cổ phiếu của VPB có hai bản ghi, một giá là NaN. groupby(level=0).describe() cho count của VPB là bao nhiêu?",
+    "choices": {
+      "A": "2.0",
+      "B": "1.0",
+      "C": "0.0",
+      "D": "NaN"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "count chỉ đếm giá trị hiện diện. size mới đếm mọi bản ghi, kể cả có NaN.",
+    "status": "active"
+  },
+  {
+    "id": "Q97696",
+    "chapter": 6,
+    "question": "unstack() làm gì với một cấp chỉ mục hàng của DataFrame?",
+    "choices": {
+      "A": "Chuyển cấp cột xuống hàng.",
+      "B": "Gộp nhóm.",
+      "C": "Nối chuỗi.",
+      "D": "Chuyển cấp chỉ mục hàng lên cột."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Ví dụ, với chỉ mục (mã, tháng), unstack() mặc định biến tháng thành nhãn cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97697",
+    "chapter": 6,
+    "question": "df1 có chỉ mục (Region, Channel, Year, Quarter). df1.unstack(['Year', 'Quarter']) làm gì?",
+    "choices": {
+      "A": "Bỏ Year, Quarter và xóa dữ liệu.",
+      "B": "Gộp Year và Quarter thành một cấp hàng.",
+      "C": "Giữ bốn cấp chỉ mục hàng và trả Series.",
+      "D": "Đưa Year và Quarter từ chỉ mục hàng lên chỉ mục cột."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Chỉ mục kết quả còn Region, Channel. Hai cấp đã chọn xuất hiện trên trục cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97698",
+    "chapter": 6,
+    "question": "Ba đại lý có các bảng product, quantity, unit_price, và bảng gia_nhap có một cost cho mỗi sản phẩm. Cách nào tính lợi nhuận tổng theo sản phẩm?",
+    "choices": {
+      "A": "Nối bốn bảng theo cột rồi cộng.",
+      "B": "Nối bốn bảng theo hàng rồi trừ tổng các đơn giá.",
+      "C": "Merge ba bảng bán hàng theo product rồi nối cost theo cột.",
+      "D": "Nối dọc ba bảng bán, merge giá nhập theo product rồi cộng lợi nhuận từng dòng theo product."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Tính từng dòng bằng quantity × (unit_price − cost) sau khi ghép giá. Sau đó mới tổng theo product.",
+    "status": "active"
+  },
+  {
+    "id": "Q97699",
+    "chapter": 6,
+    "question": "An có trong customers và không có đơn ở orders. pd.merge(orders, customers, left_on='customer_code', right_on='code') mặc định có giữ An không?",
+    "choices": {
+      "A": "Không vì merge luôn giữ mọi đơn bên trái.",
+      "B": "Có vì mặc định giữ hợp hai tập khóa.",
+      "C": "Không vì merge mặc định chỉ giữ khóa khớp ở cả hai bảng.",
+      "D": "Có vì mặc định giữ toàn bộ customers."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mặc định là inner join. Mã của An không xuất hiện trong orders nên không có hàng khớp.",
+    "status": "active"
+  },
+  {
+    "id": "Q97700",
+    "chapter": 6,
+    "question": "Bảng Hà Nội và Sài Gòn có cột amount, bảng Đà Nẵng gọi cùng chỉ tiêu là doanh_thu. Nối dọc rồi sum(amount) sẽ thế nào?",
+    "choices": {
+      "A": "Giữ hàng Đà Nẵng nhưng không tính doanh thu của chúng vì amount là NaN.",
+      "B": "Báo lỗi do khác tên cột.",
+      "C": "Loại hàng Đà Nẵng ngay khi nối.",
+      "D": "Tự coi hai tên cột giống nhau rồi tính đủ."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Pandas căn theo tên cột và sum mặc định bỏ qua NaN. Cần thống nhất tên cột trước khi nối.",
+    "status": "active"
+  },
+  {
+    "id": "Q97701",
+    "chapter": 6,
+    "question": "all_sales_indexed có chỉ mục (branch, product). Cặp ('Saigon', 'Keyboard') duy nhất có amount = 90. Lệnh nào đọc ô đó?",
+    "choices": {
+      "A": "all_sales_indexed.loc['Saigon', 'amount']",
+      "B": "all_sales_indexed.loc['Keyboard', 'amount']",
+      "C": "all_sales_indexed.loc[('Keyboard', 'Saigon'), 'amount']",
+      "D": "all_sales_indexed.loc[('Saigon', 'Keyboard'), 'amount']"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Tuple cung cấp đủ nhãn hàng theo thứ tự branch rồi product. 'amount' chọn cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97702",
+    "chapter": 6,
+    "question": "stock_prices có chỉ mục (Ma CP, Ngay). Gọi swaplevel(0, 1) mà không gán, sau đó gọi stock_prices.loc['VPB']. Điều gì xảy ra?",
+    "choices": {
+      "A": "KeyError vì Ngay đã là cấp ngoài.",
+      "B": "Trả các hàng VPB, Ngay là chỉ mục kết quả.",
+      "C": "Trả các hàng VPB đã tự sắp theo ngày.",
+      "D": "Không có hàng vì VPB bị xóa khỏi chỉ mục."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "swaplevel() trả một đối tượng mới. Bảng gốc vẫn dùng Ma CP làm cấp ngoài.",
+    "status": "active"
+  },
+  {
+    "id": "Q97703",
+    "chapter": 6,
+    "question": "Sau df_index = df.set_index(['Ma CP', 'Ngay']), bảng df gốc thay đổi thế nào?",
+    "choices": {
+      "A": "Giữ các cột và chỉ mục cũ, df_index có hai cấp mới.",
+      "B": "df cũng bị đổi sang hai cấp.",
+      "C": "df mất hai cột được chọn.",
+      "D": "df giữ các cột nhưng tự sắp lại hàng."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "set_index() mặc định không sửa tại chỗ. Phép gán chỉ lưu đối tượng kết quả vào df_index.",
+    "status": "active"
+  },
+  {
+    "id": "Q97704",
+    "chapter": 6,
+    "question": "Đối số nào của pd.merge() chỉ định cột khóa bên trái khi hai bảng có tên khóa khác nhau?",
+    "choices": {
+      "A": "left_index",
+      "B": "on",
+      "C": "left_on",
+      "D": "suffixes"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "left_on nhận tên cột hoặc khóa tương đương của bảng trái. right_on chỉ rõ khóa bảng phải.",
+    "status": "active"
+  },
+  {
+    "id": "Q97705",
+    "chapter": 6,
+    "question": "df có nhãn hàng 0,1,2 và cột City,T1,T2. Sau df.melt(id_vars='City', value_vars=['T1', 'T2'], ignore_index=False), chỉ mục hàng là gì?",
+    "choices": {
+      "A": "[0, 1, 2, 3, 4, 5]",
+      "B": "[0, 1, 2, 0, 1, 2]",
+      "C": "[0, 0, 1, 1, 2, 2]",
+      "D": "[0, 1, 2]"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "melt trải từng cột tháng theo thứ tự. ignore_index=False giữ nhãn của các hàng được lặp ở mỗi tháng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97706",
+    "chapter": 6,
+    "question": "Doanh thu trung bình Q1, Q2, Q3 lần lượt là 120, 150 và 135 triệu. Kết luận nào đúng?",
+    "choices": {
+      "A": "Q2 cao nhất và cao hơn Q1 20%.",
+      "B": "Q3 cao nhất và cao hơn Q1 12,5%.",
+      "C": "Q1 thấp nhất và thấp hơn Q3 15%.",
+      "D": "Q2 cao nhất và Q3 thấp hơn Q2 10%."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Q2 đạt 150. Mức giảm từ Q2 xuống Q3 là (150 − 135)/150 = 10%.",
+    "status": "active"
+  },
+  {
+    "id": "Q97707",
+    "chapter": 6,
+    "question": "df có các nhãn cột phân cấp ('Score', 'Math'), ('Score', 'Physics'), ('Info', 'Class'). df['Score'] trả gì?",
+    "choices": {
+      "A": "Series chỉ Math.",
+      "B": "KeyError vì Score là nhãn cấp ngoài.",
+      "C": "DataFrame hai cột Math và Physics.",
+      "D": "DataFrame ba cột với Class là NaN."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Chọn Score ở cấp ngoài giữ các cột thuộc nhóm đó và dùng tên môn học làm nhãn cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97708",
+    "chapter": 6,
+    "question": "Cần tạo và sắp xếp chỉ mục (Ma CP, Ngay) trước nhiều lượt tra cứu. Trình tự nào đúng?",
+    "choices": {
+      "A": "sort_index theo hai tên cột, set_index, rồi loc.",
+      "B": "loc, rồi set_index và sort_index.",
+      "C": "set_index, loc, rồi sort_index.",
+      "D": "set_index, sort_index, rồi loc."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Sau khi tạo hai cấp, sort_index sắp theo chỉ mục mới để có thể tra cứu hoặc cắt lát theo khóa.",
+    "status": "active"
+  },
+  {
+    "id": "Q97709",
+    "chapter": 6,
+    "question": "cn1 và cn2 có khóa ma_sp và đều có cột doanh_thu. Sau pd.merge(cn1, cn2, on='ma_sp'), tên hai cột doanh thu là gì?",
+    "choices": {
+      "A": "doanh_thu_1 và doanh_thu_2",
+      "B": "doanh_thu_x và doanh_thu_y",
+      "C": "doanh_thu và doanh_thu",
+      "D": "doanh_thu_left và doanh_thu_right"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "merge mặc định thêm hậu tố _x bên trái và _y bên phải cho tên cột bị trùng ngoài khóa.",
+    "status": "active"
+  },
+  {
+    "id": "Q97710",
+    "chapter": 6,
+    "question": "Chỉ mục stock_prices gồm Ma CP và Ngay theo thứ tự đó. loc['VPB'] và xs('2025-08-14', level='Ngay') chọn theo cấp nào?",
+    "choices": {
+      "A": "Cả hai chọn theo Ma CP.",
+      "B": "Cả hai chọn theo Ngay.",
+      "C": "loc chọn Ma CP, xs chọn Ngay.",
+      "D": "loc chọn Ngay, xs chọn Ma CP."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC6",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "loc với khóa đơn áp vào cấp ngoài, còn xs có level chỉ rõ cấp cần lọc.",
+    "status": "active"
   }
 ]

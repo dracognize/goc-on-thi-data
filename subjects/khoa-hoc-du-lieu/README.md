@@ -10,6 +10,13 @@
 
 8 bộ gồm 282 câu có đáp án và lời giải. [Câu hỏi Studocu](cau-hoi/chuong-10.json).
 
+## Quiz LMS
+
+- **Lec5** gồm 40 câu về tiền xử lý dữ liệu.
+- **Lec6** gồm 110 câu về biến đổi và ghép bảng.
+
+Mở trong [Đề thi cố định](de-thi.json) hoặc tìm theo họ bài trong chương tương ứng. Câu hỏi được biên soạn từ quiz và có lời giải tự đối chiếu.
+
 ## Ôn theo chương
 
 - [Chương 00 · Chiến lược ôn theo buổi](notes/00%20%C4%90i%E1%BB%81u%20h%C6%B0%E1%BB%9Bng/Chi%E1%BA%BFn%20l%C6%B0%E1%BB%A3c%20%C3%B4n%20theo%20bu%E1%BB%95i.md)

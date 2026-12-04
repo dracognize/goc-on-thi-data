@@ -629,6 +629,20 @@
       "name": "Studocu",
       "procedure": "Xem lời giải của từng câu trong đề.",
       "theory": ""
+    },
+    {
+      "code": "LMS-LEC5",
+      "chapter": 5,
+      "name": "Quiz LMS Lec5 – Tiền xử lý dữ liệu",
+      "procedure": "Đọc câu hỏi, chọn phương án rồi xem lời giải đối chiếu.",
+      "theory": "Bộ luyện tập biên soạn từ quiz tương ứng. Đáp án được đối chiếu theo kiến thức chuyên môn."
+    },
+    {
+      "code": "LMS-LEC6",
+      "chapter": 6,
+      "name": "Quiz LMS Lec6 – Biến đổi và ghép dữ liệu",
+      "procedure": "Đọc câu hỏi, chọn phương án rồi xem lời giải đối chiếu.",
+      "theory": "Bộ luyện tập biên soạn từ quiz tương ứng. Đáp án được đối chiếu theo kiến thức chuyên môn."
     }
   ]
 }

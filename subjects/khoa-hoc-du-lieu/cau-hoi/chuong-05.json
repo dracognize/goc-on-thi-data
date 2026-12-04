@@ -10918,5 +10918,805 @@
     "confidence": "da-duyet",
     "duplicateOf": null,
     "status": "active"
+  },
+  {
+    "id": "Q97501",
+    "chapter": 5,
+    "question": "Nhược điểm chính của Label Encoding là gì?",
+    "choices": {
+      "A": "Chỉ dùng được với dữ liệu số.",
+      "B": "Có thể tạo thứ tự giả giữa các hạng mục.",
+      "C": "Làm tăng số chiều dữ liệu.",
+      "D": "Chỉ xử lý được tối đa 10 hạng mục."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mã 0, 1, 2 có thể khiến mô hình suy ra thứ tự hay khoảng cách giữa các hạng mục vốn ngang nhau.",
+    "status": "active"
+  },
+  {
+    "id": "Q97502",
+    "chapter": 5,
+    "question": "Ưu điểm của StandardScaler so với Min-Max Normalization là gì?",
+    "choices": {
+      "A": "Đưa dữ liệu về thang dựa trên trung bình và độ lệch chuẩn.",
+      "B": "Không bị ảnh hưởng bởi ngoại lai.",
+      "C": "Giới hạn dữ liệu trong khoảng 0 đến 1.",
+      "D": "Mọi giá trị đều dương."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "StandardScaler tính z = (x − μ)/σ. Cả hai phép biến đổi tuyến tính đều giữ tỉ lệ khoảng cách. StandardScaler phù hợp khi cần căn giữa và chuẩn hóa phương sai.",
+    "status": "active"
+  },
+  {
+    "id": "Q97503",
+    "chapter": 5,
+    "question": "Cột Size có Nhỏ, Trung bình và Lớn. Khi dùng Label Encoding, mã nguyên mang ý nghĩa gì đối với mô hình?",
+    "choices": {
+      "A": "Luôn phản ánh đúng thứ tự kích cỡ vì xếp theo chữ cái.",
+      "B": "Mô hình tự động bỏ qua quan hệ của các mã.",
+      "C": "Mã tạo ra thứ tự số ngầm, có thể khác thứ tự kích cỡ.",
+      "D": "Mã được gán hoàn toàn ngẫu nhiên."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Ví dụ Lớn = 0, Nhỏ = 1, Trung bình = 2 theo thứ tự chữ cái. Muốn phản ánh kích cỡ cần đặt thứ tự Nhỏ < Trung bình < Lớn.",
+    "status": "active"
+  },
+  {
+    "id": "Q97504",
+    "chapter": 5,
+    "question": "Khi nào nên dùng RobustScaler?",
+    "choices": {
+      "A": "Khi muốn giảm số chiều.",
+      "B": "Khi tất cả các giá trị ở khoảng 0 đến 1.",
+      "C": "Chỉ khi dữ liệu phân phối chuẩn.",
+      "D": "Khi dữ liệu có nhiều giá trị ngoại lai hoặc bị lệch."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "RobustScaler mặc định trừ trung vị rồi chia cho IQR. Hai thống kê này ít bị kéo bởi giá trị cực đoan hơn trung bình và độ lệch chuẩn.",
+    "status": "active"
+  },
+  {
+    "id": "Q97505",
+    "chapter": 5,
+    "question": "Cột có ba hạng mục Mèo, Chó và Cá. One-Hot Encoding đầy đủ tạo bao nhiêu cột?",
+    "choices": {
+      "A": "3",
+      "B": "4",
+      "C": "2",
+      "D": "1"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mỗi hạng mục có một cột chỉ báo. Chọn drop='first' mới giảm số cột còn hai.",
+    "status": "active"
+  },
+  {
+    "id": "Q97506",
+    "chapter": 5,
+    "question": "Phương pháp chuẩn hóa nào ít nhạy với giá trị ngoại lai do dựa vào các tứ phân vị?",
+    "choices": {
+      "A": "Log Transformation",
+      "B": "RobustScaler",
+      "C": "StandardScaler",
+      "D": "Min-Max Normalization"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "RobustScaler sử dụng trung vị và khoảng tứ phân vị, nên một giá trị cực lớn ít thay đổi các tham số.",
+    "status": "active"
+  },
+  {
+    "id": "Q97507",
+    "chapter": 5,
+    "question": "StandardScaler mặc định chuẩn hóa dữ liệu số như thế nào?",
+    "choices": {
+      "A": "Làm dữ liệu phân bố đều.",
+      "B": "Đưa giá trị về khoảng 0 đến 1.",
+      "C": "Loại bỏ ngoại lai.",
+      "D": "Căn giữa về 0 và đưa độ lệch chuẩn về 1 đối với cột không hằng."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Trừ trung bình và chia độ lệch chuẩn. Nó thay đổi vị trí và thang đo nhưng không biến phân phối lệch thành phân phối chuẩn.",
+    "status": "active"
+  },
+  {
+    "id": "Q97508",
+    "chapter": 5,
+    "question": "KNN Imputation điền giá trị thiếu bằng cách nào?",
+    "choices": {
+      "A": "Dùng trung bình toàn cột.",
+      "B": "Dựa vào các quan sát gần giống có giá trị đã biết.",
+      "C": "Huấn luyện một mô hình hồi quy bất kỳ.",
+      "D": "Xóa các hàng thiếu."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "So sánh đặc trưng còn quan sát được để chọn hàng lân cận. Giá trị điền thường là trung bình của các láng giềng phù hợp.",
+    "status": "active"
+  },
+  {
+    "id": "Q97509",
+    "chapter": 5,
+    "question": "Nhược điểm chính của One-Hot Encoding là gì?",
+    "choices": {
+      "A": "Không xử lý được dữ liệu nhiều hạng mục.",
+      "B": "Tạo thứ tự giả.",
+      "C": "Có thể làm số chiều tăng mạnh khi có nhiều hạng mục.",
+      "D": "Luôn làm giảm độ chính xác."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Một cột có 1.000 nhãn có thể tạo 1.000 cột chỉ báo, phần lớn giá trị trong mỗi hàng là 0.",
+    "status": "active"
+  },
+  {
+    "id": "Q97510",
+    "chapter": 5,
+    "question": "Phương thức nào điền giá trị thiếu bằng một giá trị như trung bình của cột?",
+    "choices": {
+      "A": "df.fillna()",
+      "B": "df.dropna()",
+      "C": "df.drop_duplicates()",
+      "D": "df.replace()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Dùng df['x'].fillna(df['x'].mean()). dropna() xóa theo điều kiện thiếu còn drop_duplicates() bỏ bản ghi trùng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97511",
+    "chapter": 5,
+    "question": "df.drop_duplicates() dùng để làm gì?",
+    "choices": {
+      "A": "Điền thiếu bằng trung bình.",
+      "B": "Xóa cột có giá trị trùng.",
+      "C": "Loại các hàng trùng, mặc định giữ bản ghi đầu tiên.",
+      "D": "Đánh dấu các ô thiếu."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mặc định pandas so sánh toàn bộ cột và giữ lần xuất hiện đầu. Dùng subset để chỉ so sánh một số cột.",
+    "status": "active"
+  },
+  {
+    "id": "Q97512",
+    "chapter": 5,
+    "question": "Phương thức nào tạo bảng boolean với True tại các ô thiếu?",
+    "choices": {
+      "A": "df.is_na()",
+      "B": "df.drop()",
+      "C": "df.isnull()",
+      "D": "df.notnull()"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "isnull() kiểm tra thiếu theo từng ô và đồng nghĩa với isna(). notnull() cho kết quả ngược lại.",
+    "status": "active"
+  },
+  {
+    "id": "Q97513",
+    "chapter": 5,
+    "question": "Lệnh nào đếm số giá trị thiếu trong từng cột?",
+    "choices": {
+      "A": "df.describe()",
+      "B": "df.isna()",
+      "C": "df.isnull().sum()",
+      "D": "df.count()"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "isnull() tạo mặt nạ thiếu. sum() theo mặc định cộng theo cột và mỗi True được tính là 1.",
+    "status": "active"
+  },
+  {
+    "id": "Q97514",
+    "chapter": 5,
+    "question": "df.duplicated() làm gì theo mặc định?",
+    "choices": {
+      "A": "Trả về một số đếm.",
+      "B": "Trả về bảng đã xóa hàng trùng.",
+      "C": "Đánh dấu ô thiếu.",
+      "D": "Trả về Series boolean, đánh dấu các lần lặp sau bản đầu tiên."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "keep='first' là mặc định. Bản đầu có kết quả False và các bản lặp sau có kết quả True.",
+    "status": "active"
+  },
+  {
+    "id": "Q97515",
+    "chapter": 5,
+    "question": "Khi nào nên dùng mã nguyên có thứ tự thay cho One-Hot Encoding?",
+    "choices": {
+      "A": "Khi các hạng mục có thứ tự tự nhiên.",
+      "B": "Khi có ngoại lai.",
+      "C": "Mỗi khi có rất nhiều hạng mục.",
+      "D": "Mỗi khi mô hình cần số."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Ví dụ S < M < L có thứ tự. Dùng OrdinalEncoder với thứ tự chỉ định để mã hóa đặc trưng có thứ bậc.",
+    "status": "active"
+  },
+  {
+    "id": "Q97516",
+    "chapter": 5,
+    "question": "Ưu điểm của điền thiếu bằng trung vị so với trung bình là gì?",
+    "choices": {
+      "A": "Chỉ áp dụng được với dữ liệu phân loại.",
+      "B": "Luôn cho kết quả chính xác hơn.",
+      "C": "Ít bị ảnh hưởng bởi giá trị ngoại lai.",
+      "D": "Dễ viết hơn."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Với [1, 2, 100], trung vị là 2 trong khi trung bình bị kéo lên khoảng 34,33.",
+    "status": "active"
+  },
+  {
+    "id": "Q97517",
+    "chapter": 5,
+    "question": "Thư viện nào cung cấp lớp OneHotEncoder?",
+    "choices": {
+      "A": "Matplotlib",
+      "B": "TensorFlow",
+      "C": "Scikit-learn",
+      "D": "Pandas"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Lớp OneHotEncoder thuộc sklearn.preprocessing. Pandas cũng có thể tạo mã one-hot qua pd.get_dummies().",
+    "status": "active"
+  },
+  {
+    "id": "Q97518",
+    "chapter": 5,
+    "question": "Làm thế nào phát hiện các hàng trùng trong df?",
+    "choices": {
+      "A": "df.duplicated()",
+      "B": "df.unique()",
+      "C": "df.value_counts()",
+      "D": "df.drop()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Dùng df.duplicated() để tạo mặt nạ theo hàng và df[df.duplicated()] để xem các lần lặp sau bản đầu.",
+    "status": "active"
+  },
+  {
+    "id": "Q97519",
+    "chapter": 5,
+    "question": "Nhân viên rất không hài lòng có xu hướng bỏ qua câu hỏi về chính mức độ hài lòng. Đây là kiểu thiếu nào?",
+    "choices": {
+      "A": "MCAR",
+      "B": "MAR",
+      "C": "MD",
+      "D": "MNAR"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Việc thiếu phụ thuộc vào giá trị chưa quan sát của chính mức hài lòng, nên thuộc Missing Not At Random.",
+    "status": "active"
+  },
+  {
+    "id": "Q97520",
+    "chapter": 5,
+    "question": "Random Forest Regression dự đoán giá trị thiếu dựa trên dữ liệu nào?",
+    "choices": {
+      "A": "Các hàng thiếu bị xóa.",
+      "B": "Trung bình toàn cột.",
+      "C": "Chỉ trung vị cột.",
+      "D": "Các đặc trưng đã biết ở những cột khác."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Huấn luyện bằng các dòng có giá trị đích rồi dùng đặc trưng của các dòng thiếu để ước lượng giá trị cần điền.",
+    "status": "active"
+  },
+  {
+    "id": "Q97521",
+    "chapter": 5,
+    "question": "Lệnh nào điền thiếu bằng mode của cột column_name?",
+    "choices": {
+      "A": "df['column_name'].fillna('mode')",
+      "B": "df['column_name'].fillna(df['column_name'].mode()[0])",
+      "C": "df['column_name'].ffill()",
+      "D": "df['column_name'].fillna(df['column_name'].mean())"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "mode() trả về các giá trị xuất hiện nhiều nhất. Chọn phần tử đầu khi cột có ít nhất một giá trị được quan sát.",
+    "status": "active"
+  },
+  {
+    "id": "Q97522",
+    "chapter": 5,
+    "question": "Mục đích chính của Label Encoding là gì?",
+    "choices": {
+      "A": "Đổi số thành văn bản.",
+      "B": "Đổi các nhãn thành mã số nguyên.",
+      "C": "Điền giá trị thiếu.",
+      "D": "Tạo một cột cho mỗi hạng mục."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mỗi nhãn nhận một mã nguyên. Ví dụ hai nhãn Đỏ và Xanh có mã 0 và 1.",
+    "status": "active"
+  },
+  {
+    "id": "Q97523",
+    "chapter": 5,
+    "question": "Kỹ thuật nào dùng mô hình học máy để dự đoán giá trị thiếu?",
+    "choices": {
+      "A": "Hồi quy như Random Forest Regression.",
+      "B": "Điền trung bình hoặc trung vị.",
+      "C": "Bỏ qua toàn bộ cột.",
+      "D": "Xóa hàng hoặc cột."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mô hình học quan hệ giữa cột cần dự đoán và các đặc trưng đã biết thay vì dùng chung một giá trị thống kê.",
+    "status": "active"
+  },
+  {
+    "id": "Q97524",
+    "chapter": 5,
+    "question": "Lệnh nào xóa các hàng có ít nhất một ô thiếu?",
+    "choices": {
+      "A": "df.dropna(axis=0)",
+      "B": "df.drop(na_values=True)",
+      "C": "df.dropna(how='all')",
+      "D": "df.fillna(inplace=True)"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Với axis=0 và how='any' mặc định, chỉ cần một ô thiếu là hàng bị loại. how='all' chỉ xóa hàng thiếu ở mọi cột xét.",
+    "status": "active"
+  },
+  {
+    "id": "Q97525",
+    "chapter": 5,
+    "question": "df.isnull() và df.isna() khác nhau thế nào?",
+    "choices": {
+      "A": "Hai tên đồng nghĩa và cho cùng kết quả.",
+      "B": "isnull() đã lỗi thời.",
+      "C": "isnull() chỉ nhận NaN, isna() nhận cả None.",
+      "D": "Hai hàm lần lượt chỉ dành cho Series và DataFrame."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Trong pandas, isnull() là bí danh của isna(). Cả hai tạo mặt nạ đánh dấu các ô thiếu.",
+    "status": "active"
+  },
+  {
+    "id": "Q97526",
+    "chapter": 5,
+    "question": "Rủi ro của việc xóa hàng thiếu bằng dropna() là gì?",
+    "choices": {
+      "A": "Luôn làm mô hình lỗi.",
+      "B": "Có thể làm mất nhiều dữ liệu và gây sai lệch mẫu.",
+      "C": "Không dùng được với dữ liệu phân loại.",
+      "D": "Luôn tốn nhiều thời gian."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Nếu một nhóm quan trọng hay có giá trị thiếu, xóa toàn bộ hàng thiếu sẽ khiến nhóm đó bị đánh giá thấp trong mẫu còn lại.",
+    "status": "active"
+  },
+  {
+    "id": "Q97527",
+    "chapter": 5,
+    "question": "Phương pháp nào biểu diễn mỗi hạng mục bằng cột nhị phân?",
+    "choices": {
+      "A": "One-Hot Encoding",
+      "B": "StandardScaler",
+      "C": "Label Encoding",
+      "D": "Min-Max Normalization"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Ví dụ Mèo được mã hóa (1,0,0) và Chó được mã hóa (0,1,0) trong ba cột chỉ báo.",
+    "status": "active"
+  },
+  {
+    "id": "Q97528",
+    "chapter": 5,
+    "question": "Xác suất thiếu thu nhập cao hơn ở nhóm khách hàng trẻ. Nếu tuổi đã quan sát được và giải thích sự khác biệt, kiểu thiếu này là gì?",
+    "choices": {
+      "A": "MNAR vì luôn phụ thuộc thu nhập.",
+      "B": "MCAR",
+      "C": "MAR",
+      "D": "MNAR vì tuổi hoàn toàn không quan sát được."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Khi xác suất thiếu phụ thuộc tuổi đã quan sát, và sau khi xét tuổi không phụ thuộc thu nhập chưa quan sát, cơ chế là MAR.",
+    "status": "active"
+  },
+  {
+    "id": "Q97529",
+    "chapter": 5,
+    "question": "Các nhãn S, M, L có thứ tự rõ ràng. Nên dùng cách mã hóa nào?",
+    "choices": {
+      "A": "StandardScaler",
+      "B": "One-Hot Encoding",
+      "C": "RobustScaler",
+      "D": "Mã hóa thứ bậc bằng số nguyên."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Đặt S = 0, M = 1, L = 2 để bảo toàn thứ tự. Dùng OrdinalEncoder với thứ tự được chỉ định khi mã hóa đặc trưng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97530",
+    "chapter": 5,
+    "question": "Với s = pd.Series(['a,b,c']), phần tử đầu của s.str.split(',') là gì?",
+    "choices": {
+      "A": "['a', 'b', 'c']",
+      "B": "('a', 'b', 'c')",
+      "C": "Một chuỗi có dấu phẩy.",
+      "D": "'abc'"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": ".str.split áp dụng phép tách cho từng phần tử của Series. Mỗi phần tử kết quả là một danh sách.",
+    "status": "active"
+  },
+  {
+    "id": "Q97531",
+    "chapter": 5,
+    "question": "Lệnh nào điền giá trị thiếu ở age bằng trung vị của age?",
+    "choices": {
+      "A": "df['age'].fillna(df['age'].median())",
+      "B": "df['age'].dropna()",
+      "C": "df.fillna(median)",
+      "D": "df['age'].fillna(df['age'].mean())"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Tính trung vị của cột rồi truyền vào fillna(). Muốn lưu vào bảng, gán Series kết quả trở lại df['age'].",
+    "status": "active"
+  },
+  {
+    "id": "Q97532",
+    "chapter": 5,
+    "question": "Với s = pd.Series(['hello world']), phần tử đầu của s.str.title() là gì?",
+    "choices": {
+      "A": "'HELLO WORLD'",
+      "B": "'hello-world'",
+      "C": "'hello world'",
+      "D": "'Hello World'"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "title() viết hoa ký tự đầu của từng từ và chuyển phần còn lại về chữ thường.",
+    "status": "active"
+  },
+  {
+    "id": "Q97533",
+    "chapter": 5,
+    "question": "One-Hot Encoding giải quyết nhược điểm nào của Label Encoding?",
+    "choices": {
+      "A": "Thứ tự giả giữa các hạng mục.",
+      "B": "Dữ liệu thiếu.",
+      "C": "Dữ liệu trùng.",
+      "D": "Giá trị ngoại lai."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Các cột chỉ báo riêng biệt không đặt các hạng mục trên một trục mã nguyên có thứ tự.",
+    "status": "active"
+  },
+  {
+    "id": "Q97534",
+    "chapter": 5,
+    "question": "Công thức Min-Max Normalization cho cột x là gì?",
+    "choices": {
+      "A": "(x - median) / IQR",
+      "B": "(x - mean) / std",
+      "C": "(x - min) / (max - min)",
+      "D": "x / std"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Nếu max lớn hơn min, phép biến đổi đưa min về 0, max về 1 và nội suy tuyến tính các giá trị giữa chúng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97535",
+    "chapter": 5,
+    "question": "Phương thức .str.len() trên một Series chuỗi dùng để làm gì?",
+    "choices": {
+      "A": "Đếm số ký tự của từng chuỗi.",
+      "B": "Chuyển chuỗi thành số.",
+      "C": "Kiểm tra chuỗi rỗng và trả về boolean.",
+      "D": "Tách chuỗi thành danh sách."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Ví dụ pd.Series(['abc', '']).str.len() trả về 3 và 0.",
+    "status": "active"
+  },
+  {
+    "id": "Q97536",
+    "chapter": 5,
+    "question": "Phương pháp nào biểu diễn tên thành phố không có thứ tự và tránh áp thứ tự giả?",
+    "choices": {
+      "A": "Target Encoding",
+      "B": "Ordinal Encoding",
+      "C": "One-Hot Encoding",
+      "D": "Label Encoding"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Khi số nhãn vừa phải, dùng một cột 0/1 cho mỗi thành phố. Các mã nguyên thứ bậc có thể làm mô hình suy ra quan hệ không có thật.",
+    "status": "active"
+  },
+  {
+    "id": "Q97537",
+    "chapter": 5,
+    "question": "Lệnh nào xóa các hàng trùng trực tiếp trong df?",
+    "choices": {
+      "A": "df.drop_duplicates(inplace=True)",
+      "B": "df.duplicated(subset=['column_name']).drop()",
+      "C": "df.dropna(subset=df.duplicated())",
+      "D": "df.duplicated().drop()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "drop_duplicates(inplace=True) cập nhật DataFrame. duplicated() tự nó chỉ trả về mặt nạ boolean.",
+    "status": "active"
+  },
+  {
+    "id": "Q97538",
+    "chapter": 5,
+    "question": "Nhược điểm thường gặp của KNN Imputation trên bộ dữ liệu lớn là gì?",
+    "choices": {
+      "A": "Chỉ hoạt động với biến phân loại.",
+      "B": "Tốn phép tính và bộ nhớ để tìm láng giềng.",
+      "C": "Chỉ điền được một giá trị thiếu.",
+      "D": "Luôn kém hơn phương pháp đơn giản."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Tìm láng giềng phải so sánh khoảng cách giữa nhiều quan sát. Chi phí thường tăng theo số hàng và số đặc trưng.",
+    "status": "active"
+  },
+  {
+    "id": "Q97539",
+    "chapter": 5,
+    "question": "Phương thức nào kiểm tra tiền tố của chuỗi trong một Series?",
+    "choices": {
+      "A": ".str.contains()",
+      "B": ".str.startswith()",
+      "C": ".str.endswith()",
+      "D": ".str.split()"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "startswith() chỉ khớp ở đầu chuỗi. contains() có thể khớp ở bất kỳ vị trí nào.",
+    "status": "active"
+  },
+  {
+    "id": "Q97540",
+    "chapter": 5,
+    "question": "Phương thức mặc định loại mọi hàng trong df có ít nhất một ô thiếu là gì?",
+    "choices": {
+      "A": "df.isna().sum()",
+      "B": "df.fillna(0)",
+      "C": "df.drop()",
+      "D": "df.dropna()"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC5",
+    "level": "Vận dụng",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "explanation": "Mặc định dropna() xét theo hàng và dùng how='any'. Phương thức trả về bảng mới trừ khi dùng inplace=True.",
+    "status": "active"
   }
 ]
