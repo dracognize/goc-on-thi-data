@@ -12,10 +12,20 @@
 
 ## Quiz LMS
 
-- **Lec5** gồm 40 câu về tiền xử lý dữ liệu.
-- **Lec6** gồm 110 câu về biến đổi và ghép bảng.
+Có 8 bộ gồm 385 câu trong [Đề thi cố định](de-thi.json) và trong các chương tương ứng.
 
-Mở trong [Đề thi cố định](de-thi.json) hoặc tìm theo họ bài trong chương tương ứng. Câu hỏi được biên soạn từ quiz và có lời giải tự đối chiếu.
+| Quiz | Số câu |
+| --- | ---: |
+| Lec1_W1 | 25 |
+| Lec2_W2 | 25 |
+| Lec2_W3 | 25 |
+| Lec3 | 30 |
+| Lec5 | 40 |
+| Lec6 | 110 |
+| Lec7 | 40 |
+| Lec8 | 90 |
+
+Sáu bộ Lec1–3 và Lec7–8 sử dụng đáp án công bố trên LMS. Hai bộ Lec5 và Lec6 có đáp án tự đối chiếu vì bài xem lại chưa hiện đáp án chính thức. Lec4 đã đóng và chưa có bài xem lại để nhập.
 
 ## Ôn theo chương
 

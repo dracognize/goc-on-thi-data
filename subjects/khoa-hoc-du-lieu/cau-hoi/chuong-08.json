@@ -9508,5 +9508,1722 @@
     "confidence": "da-duyet",
     "duplicateOf": null,
     "status": "active"
+  },
+  {
+    "id": "Q98301",
+    "chapter": 8,
+    "question": "ROC AUC kỳ vọng của bộ phân loại ngẫu nhiên là bao nhiêu?",
+    "choices": {
+      "A": "0.0",
+      "B": "0.5",
+      "C": "0.8",
+      "D": "1.0"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98302",
+    "chapter": 8,
+    "question": "Học máy khác lập trình bằng quy tắc ở điểm nào?",
+    "choices": {
+      "A": "Máy tự sinh dữ liệu mới.",
+      "B": "Máy lưu nhiều dữ liệu hơn.",
+      "C": "Máy học quy luật từ dữ liệu.",
+      "D": "Máy chạy nhanh hơn con người."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98303",
+    "chapter": 8,
+    "question": "Biện pháp nào có thể giảm underfitting?",
+    "choices": {
+      "A": "Dùng mô hình đơn giản hơn.",
+      "B": "Bớt đặc trưng.",
+      "C": "Giảm thời gian huấn luyện.",
+      "D": "Dùng mô hình biểu đạt phức tạp hơn, ví dụ tăng bậc đa thức."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98304",
+    "chapter": 8,
+    "question": "Ví dụ nào gần nhất với học củng cố?",
+    "choices": {
+      "A": "Ôn đề có đáp án.",
+      "B": "Học đi qua thử nghiệm và phản hồi thưởng phạt.",
+      "C": "Xếp sách theo thể loại.",
+      "D": "Tổng hợp số liệu cuối năm."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98305",
+    "chapter": 8,
+    "question": "ROC AUC là gì?",
+    "choices": {
+      "A": "Chiều dài đường ROC.",
+      "B": "Độ dốc đường ROC.",
+      "C": "Diện tích dưới đường ROC.",
+      "D": "Điểm cao nhất của ROC."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98306",
+    "chapter": 8,
+    "question": "Chỉ số nào đánh giá trên nhiều ngưỡng thay vì chọn một ngưỡng cụ thể?",
+    "choices": {
+      "A": "Accuracy",
+      "B": "Recall",
+      "C": "Precision",
+      "D": "ROC AUC"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98307",
+    "chapter": 8,
+    "question": "Precision trả lời câu hỏi nào?",
+    "choices": {
+      "A": "Sai số trung bình là bao nhiêu?",
+      "B": "Trong số dự báo dương tính, có bao nhiêu là đúng?",
+      "C": "Tổng cộng bỏ sót bao nhiêu ca?",
+      "D": "Mô hình dự đoán đúng bao nhiêu phần trăm tổng số mẫu?"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98308",
+    "chapter": 8,
+    "question": "R² trong hồi quy mô tả điều gì?",
+    "choices": {
+      "A": "Sai số tuyệt đối trung bình.",
+      "B": "Số lượng đặc trưng.",
+      "C": "Độ chính xác phân loại.",
+      "D": "Mức cải thiện so với dự đoán bằng trung bình, thường diễn giải là phần biến thiên được mô hình giải thích."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98309",
+    "chapter": 8,
+    "question": "Recall trả lời câu hỏi nào?",
+    "choices": {
+      "A": "Dữ liệu có cân bằng không?",
+      "B": "Mô hình chạy nhanh thế nào?",
+      "C": "Có bao nhiêu báo động giả?",
+      "D": "Trong các ca dương tính thật, mô hình tìm ra bao nhiêu?"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98310",
+    "chapter": 8,
+    "question": "Tập nào phù hợp để ước lượng RMSE sau cùng trên dữ liệu mô hình chưa thấy?",
+    "choices": {
+      "A": "Tập test.",
+      "B": "Dữ liệu chưa có giá trị thực.",
+      "C": "Chỉ tập train.",
+      "D": "Không dùng được RMSE."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98311",
+    "chapter": 8,
+    "question": "Data Scaling là quá trình gì?",
+    "choices": {
+      "A": "Đưa các đặc trưng về thang đo phù hợp.",
+      "B": "Xóa dữ liệu lỗi.",
+      "C": "Mã hóa nhãn.",
+      "D": "Tăng số hàng."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98312",
+    "chapter": 8,
+    "question": "Dự đoán khách rời dịch vụ hay không thuộc bài toán nào?",
+    "choices": {
+      "A": "Hồi quy",
+      "B": "Học củng cố",
+      "C": "Phân loại",
+      "D": "Phân cụm"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98313",
+    "chapter": 8,
+    "question": "Lệnh nào khởi tạo hồi quy tuyến tính trong scikit-learn?",
+    "choices": {
+      "A": "KNeighborsClassifier()",
+      "B": "LinearRegression()",
+      "C": "DecisionTreeRegressor()",
+      "D": "LogisticRegression()"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98314",
+    "chapter": 8,
+    "question": "Hàm nào trả xác suất dự đoán trong Logistic Regression?",
+    "choices": {
+      "A": ".transform()",
+      "B": ".score()",
+      "C": ".predict_proba()",
+      "D": ".predict()"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98315",
+    "chapter": 8,
+    "question": "Điều quan trọng đối với tập test là gì?",
+    "choices": {
+      "A": "Phải có nhiều hàng hơn train.",
+      "B": "Mô hình đã gặp dữ liệu này ở train.",
+      "C": "Dữ liệu độc lập với quá trình huấn luyện.",
+      "D": "Dữ liệu phải dễ dự đoán."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98316",
+    "chapter": 8,
+    "question": "Đường ROC thể hiện cặp đại lượng nào?",
+    "choices": {
+      "A": "F1 và AUC",
+      "B": "Accuracy và Loss",
+      "C": "Precision và Recall",
+      "D": "TPR và FPR"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98317",
+    "chapter": 8,
+    "question": "False Positive là trường hợp nào?",
+    "choices": {
+      "A": "Thực tế âm, dự đoán dương.",
+      "B": "Dự đoán đúng âm.",
+      "C": "Thực tế dương, dự đoán âm.",
+      "D": "Dự đoán đúng dương."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98318",
+    "chapter": 8,
+    "question": "Với 1000 dòng, dùng 999 để train và 1 để test có rủi ro gì?",
+    "choices": {
+      "A": "Một dòng test quá ít để đại diện cho hiệu suất.",
+      "B": "Huấn luyện luôn quá lâu.",
+      "C": "Không có rủi ro.",
+      "D": "Mô hình không học được gì."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98319",
+    "chapter": 8,
+    "question": "Dùng email được gắn nhãn rác hoặc thường để học nhận diện thư rác là kiểu học gì?",
+    "choices": {
+      "A": "Học sâu",
+      "B": "Học có giám sát",
+      "C": "Học củng cố",
+      "D": "Học không giám sát"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98320",
+    "chapter": 8,
+    "question": "TP = 8, FN = 2, FP = 5. Precision bằng bao nhiêu?",
+    "choices": {
+      "A": "8/(8+2) = 0,8",
+      "B": "8/(8+5) ≈ 0,615",
+      "C": "95/100 = 0,95",
+      "D": "8/100 = 0,08"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98321",
+    "chapter": 8,
+    "question": ".fit() của mô hình scikit-learn làm gì?",
+    "choices": {
+      "A": "Tách train và test.",
+      "B": "Dự đoán dữ liệu mới.",
+      "C": "Huấn luyện mô hình từ dữ liệu.",
+      "D": "Vẽ biểu đồ."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98322",
+    "chapter": 8,
+    "question": ".predict() của mô hình scikit-learn làm gì?",
+    "choices": {
+      "A": "Tính accuracy.",
+      "B": "Tải tệp dữ liệu.",
+      "C": "Huấn luyện mô hình.",
+      "D": "Đưa ra dự đoán từ dữ liệu đầu vào."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98323",
+    "chapter": 8,
+    "question": "mean_squared_error(y_true, y_pred) tính gì?",
+    "choices": {
+      "A": "MSE",
+      "B": "Accuracy",
+      "C": "F1",
+      "D": "R²"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98324",
+    "chapter": 8,
+    "question": "plot_tree() dùng để làm gì?",
+    "choices": {
+      "A": "Vẽ đường ROC.",
+      "B": "Vẽ scatter plot.",
+      "C": "Hiển thị cấu trúc cây quyết định.",
+      "D": "Tính accuracy."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98325",
+    "chapter": 8,
+    "question": "Mô hình đạt điểm rất cao trên train và thấp trên test có dấu hiệu gì?",
+    "choices": {
+      "A": "Khớp tốt",
+      "B": "Nhiễu",
+      "C": "Underfitting",
+      "D": "Overfitting"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98326",
+    "chapter": 8,
+    "question": "Mô hình quá đơn giản nên sai nhiều ngay cả trên tập train. Đây là gì?",
+    "choices": {
+      "A": "Tổng quát hóa",
+      "B": "Tối ưu hóa",
+      "C": "Overfitting",
+      "D": "Underfitting"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98327",
+    "chapter": 8,
+    "question": "Kết quả của phân cụm là gì?",
+    "choices": {
+      "A": "Một giá trị số cần dự đoán.",
+      "B": "Một chuỗi hành động tối ưu.",
+      "C": "Các nhóm quan sát tương tự.",
+      "D": "Nhãn phân loại biết sẵn."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98328",
+    "chapter": 8,
+    "question": "Gom bài báo có nội dung giống nhau mà không cung cấp chủ đề trước thuộc kiểu học gì?",
+    "choices": {
+      "A": "Học củng cố",
+      "B": "Học có giám sát",
+      "C": "Học không giám sát",
+      "D": "Hồi quy tuyến tính"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98329",
+    "chapter": 8,
+    "question": "Nếu mô hình quá đơn giản so với dạng quan hệ trong dữ liệu, MSE trên train và test thường thế nào?",
+    "choices": {
+      "A": "Cả hai thấp.",
+      "B": "Train cao, test thấp.",
+      "C": "Cả hai cao.",
+      "D": "Train thấp, test cao."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98330",
+    "chapter": 8,
+    "question": "Khi nào accuracy có thể xấp xỉ F1?",
+    "choices": {
+      "A": "Không bao giờ.",
+      "B": "Khi dữ liệu mất cân bằng.",
+      "C": "Khi precision bằng 0.",
+      "D": "Khi các lớp cân bằng và mô hình phân loại tốt đều hai lớp."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98331",
+    "chapter": 8,
+    "question": "Khi huấn luyện hồi quy tuyến tính bằng gradient descent, nên cân nhắc scaling nhất khi nào?",
+    "choices": {
+      "A": "Các đặc trưng có cùng đơn vị và thang đo.",
+      "B": "Các đặc trưng có thang đo rất khác nhau.",
+      "C": "Không dùng máy tính.",
+      "D": "Có ít dữ liệu."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "Bản nguồn dùng từ “bắt buộc”. Scaling có ích về điều kiện số và tốc độ hội tụ, nhưng không luôn bắt buộc đối với hồi quy OLS."
+  },
+  {
+    "id": "Q98332",
+    "chapter": 8,
+    "question": "Confusion Matrix dùng cho bài toán nào?",
+    "choices": {
+      "A": "Hồi quy",
+      "B": "Phân cụm",
+      "C": "Phân loại",
+      "D": "Giảm chiều"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98333",
+    "chapter": 8,
+    "question": "A có accuracy 95% nhưng F1 thấp. B có accuracy 90% nhưng F1 cao. Nếu lớp ít gặp là lớp quan tâm, nên cân nhắc mô hình nào?",
+    "choices": {
+      "A": "Cả hai như nhau.",
+      "B": "Không cân nhắc mô hình nào.",
+      "C": "B vì F1 của lớp quan tâm cao hơn.",
+      "D": "A chỉ vì accuracy cao hơn."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98334",
+    "chapter": 8,
+    "question": "Bài toán nào phù hợp với hồi quy tuyến tính nhất?",
+    "choices": {
+      "A": "Chơi cờ vua.",
+      "B": "Dự đoán chiều cao con từ chiều cao bố mẹ.",
+      "C": "Phân loại chó và mèo.",
+      "D": "Gom nhóm tin tức."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98335",
+    "chapter": 8,
+    "question": "Logistic Regression thường dùng cho loại bài toán nào?",
+    "choices": {
+      "A": "Phân cụm",
+      "B": "Phân loại",
+      "C": "Tìm luật kết hợp",
+      "D": "Hồi quy biến liên tục"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98336",
+    "chapter": 8,
+    "question": "Học thuộc dữ liệu ôn nhưng không làm được câu tương tự có số liệu mới là ví dụ của gì?",
+    "choices": {
+      "A": "Overfitting",
+      "B": "Thông minh",
+      "C": "Underfitting",
+      "D": "Hiểu bản chất"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98337",
+    "chapter": 8,
+    "question": "Ma trận nhầm lẫn của bộ phân loại hoàn hảo có dạng nào?",
+    "choices": {
+      "A": "Có số trên đường chéo chính, FP và FN bằng 0.",
+      "B": "Mọi ô bằng 0.",
+      "C": "Chỉ đường chéo phụ khác 0.",
+      "D": "Mọi ô bằng nhau."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98338",
+    "chapter": 8,
+    "question": "R² = 0 cho biết điều gì?",
+    "choices": {
+      "A": "Dự đoán hoàn hảo.",
+      "B": "Dự đoán ngược hoàn toàn.",
+      "C": "Tổng bình phương sai số bằng cách dự đoán giá trị trung bình.",
+      "D": "Mô hình bị lỗi."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98339",
+    "chapter": 8,
+    "question": "Cây quyết định phát triển quá sâu tới từng lá một mẫu dễ gặp gì?",
+    "choices": {
+      "A": "Mất dữ liệu",
+      "B": "Underfitting",
+      "C": "Chạy chậm",
+      "D": "Overfitting"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98340",
+    "chapter": 8,
+    "question": "ROC của bộ phân loại ngẫu nhiên lý tưởng theo kỳ vọng có dạng nào?",
+    "choices": {
+      "A": "Nằm ngang.",
+      "B": "Cong về góc trên trái.",
+      "C": "Thẳng đứng.",
+      "D": "Đường chéo từ (0,0) đến (1,1)."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98341",
+    "chapter": 8,
+    "question": "Một bộ phân loại tốt thường có đường ROC thế nào?",
+    "choices": {
+      "A": "Nằm ngang.",
+      "B": "Trùng đường chéo.",
+      "C": "Tiến gần góc (0,1).",
+      "D": "Nằm dưới đường chéo."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98342",
+    "chapter": 8,
+    "question": "Đặc điểm của mô hình khớp tốt là gì?",
+    "choices": {
+      "A": "Sai nhiều trên cả train và test.",
+      "B": "Sai trên train nhưng đúng trên test.",
+      "C": "Hiệu suất tốt trên train và duy trì trên test.",
+      "D": "Đúng 100% trên train nhưng sai nhiều trên test."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98343",
+    "chapter": 8,
+    "question": "Phát hiện gian lận khi đã có dữ liệu lịch sử gắn nhãn Gian lận hoặc Hợp lệ là bài toán gì?",
+    "choices": {
+      "A": "Học củng cố.",
+      "B": "Phân loại có giám sát.",
+      "C": "Hồi quy số tiền.",
+      "D": "Học không giám sát."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98344",
+    "chapter": 8,
+    "question": "Scaling đặc trưng có thể giúp gì khi huấn luyện Linear Regression bằng gradient descent?",
+    "choices": {
+      "A": "Tăng số hàng.",
+      "B": "Làm đồ thị đẹp hơn.",
+      "C": "Giúp tối ưu hội tụ nhanh và ổn định hơn.",
+      "D": "Biến hồi quy thành phân loại."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98345",
+    "chapter": 8,
+    "question": "Mục tiêu cuối cùng của mô hình học máy là gì?",
+    "choices": {
+      "A": "Giao diện đẹp.",
+      "B": "Không bao giờ báo lỗi.",
+      "C": "Hoạt động tốt trên dữ liệu thực tế chưa gặp.",
+      "D": "Ghi nhớ toàn bộ quá khứ."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98346",
+    "chapter": 8,
+    "question": "Mục tiêu của bài toán hồi quy thường là dự đoán kiểu giá trị nào?",
+    "choices": {
+      "A": "Rời rạc như Có hoặc Không.",
+      "B": "Giá trị số như tiền hoặc nhiệt độ.",
+      "C": "Danh mục như đỏ, xanh, vàng.",
+      "D": "Nhãn nhị phân."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98347",
+    "chapter": 8,
+    "question": "Dùng đúng bài đã giải trên lớp làm bài kiểm tra. Điểm cao có chứng minh khả năng làm bài mới không?",
+    "choices": {
+      "A": "Không xác định được.",
+      "B": "Có, vì học sinh chăm chỉ.",
+      "C": "Không, điểm cao có thể do nhớ bài đã gặp.",
+      "D": "Có, vì điểm số cao."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98348",
+    "chapter": 8,
+    "question": "Bệnh có tỷ lệ 1%. Nếu mô hình luôn dự đoán Không bệnh, accuracy bằng bao nhiêu?",
+    "choices": {
+      "A": "1%",
+      "B": "0%",
+      "C": "50%",
+      "D": "99%"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98349",
+    "chapter": 8,
+    "question": "Với KNN dùng khoảng cách Euclid chưa scaling, đổi tuổi từ năm sang ngày ảnh hưởng thế nào?",
+    "choices": {
+      "A": "Chênh lệch tuổi tăng và có thể lấn át đặc trưng khác.",
+      "B": "Khoảng cách luôn giảm.",
+      "C": "Không ảnh hưởng.",
+      "D": "Tuổi bị tự động bỏ qua."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98350",
+    "chapter": 8,
+    "question": "KNN hồi quy với trọng số đều tính dự đoán thế nào?",
+    "choices": {
+      "A": "Lấy một giá trị bất kỳ.",
+      "B": "Trung bình giá trị của k láng giềng gần nhất.",
+      "C": "Giá trị lớn nhất của láng giềng.",
+      "D": "Nhãn xuất hiện nhiều nhất."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98351",
+    "chapter": 8,
+    "question": "Dự đoán nhiệt độ ngày mai, ví dụ 28,5 °C, thuộc bài toán nào?",
+    "choices": {
+      "A": "Hồi quy",
+      "B": "Phân loại",
+      "C": "Giảm chiều",
+      "D": "Phân cụm"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98352",
+    "chapter": 8,
+    "question": "Nếu toàn bộ dữ liệu dùng để train và không có tập test, điều gì khó đánh giá khách quan?",
+    "choices": {
+      "A": "Tham số mô hình.",
+      "B": "Khả năng tổng quát hóa trên dữ liệu mới.",
+      "C": "Thời gian chạy mô hình.",
+      "D": "Cách cài thư viện."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98353",
+    "chapter": 8,
+    "question": "KNN chưa scale các đặc trưng có thể gặp vấn đề gì?",
+    "choices": {
+      "A": "Đặc trưng có biên độ lớn chi phối khoảng cách.",
+      "B": "Luôn chạy chậm.",
+      "C": "Luôn overfit.",
+      "D": "Luôn lỗi không chạy."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98354",
+    "chapter": 8,
+    "question": "Nếu mô hình sai nhiều ngay cả trên tập train do underfitting, nên làm gì trước khi đánh giá cuối trên test?",
+    "choices": {
+      "A": "Thử test ngay.",
+      "B": "Hy vọng kết quả trên test tốt.",
+      "C": "Xem lại mô hình, đặc trưng hoặc cách huấn luyện.",
+      "D": "Chọn ngẫu nhiên."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98355",
+    "chapter": 8,
+    "question": "Rủi ro khi tập train quá nhỏ là gì?",
+    "choices": {
+      "A": "Không ảnh hưởng.",
+      "B": "Mô hình có thể không đủ dữ liệu để học quy luật chung.",
+      "C": "Chắc chắn học nhanh và chính xác.",
+      "D": "Chắc chắn overfit nặng."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "Ít dữ liệu có thể làm mô hình tổng quát hóa kém. Riêng việc ít dữ liệu không đủ để kết luận underfitting."
+  },
+  {
+    "id": "Q98356",
+    "chapter": 8,
+    "question": "Nguyên nhân thường gặp dẫn đến overfitting là gì?",
+    "choices": {
+      "A": "Dữ liệu quá sạch.",
+      "B": "Mô hình quá linh hoạt, học cả nhiễu.",
+      "C": "Mô hình quá đơn giản.",
+      "D": "Tập test quá lớn."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98357",
+    "chapter": 8,
+    "question": "Nguyên nhân thường gặp dẫn đến underfitting là gì?",
+    "choices": {
+      "A": "Mô hình quá phức tạp.",
+      "B": "Train quá lâu.",
+      "C": "Dữ liệu quá nhiều.",
+      "D": "Mô hình quá đơn giản để học quan hệ cần thiết."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98358",
+    "chapter": 8,
+    "question": "Nhiễu có thể dẫn đến overfitting theo cách nào?",
+    "choices": {
+      "A": "Nhiễu luôn làm underfit.",
+      "B": "Nhiễu luôn giúp học tốt hơn.",
+      "C": "Nhiễu không có ảnh hưởng.",
+      "D": "Mô hình có thể học nhầm các dao động nhiễu thành quy luật."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98359",
+    "chapter": 8,
+    "question": "Precision dùng các thành phần nào của ma trận nhầm lẫn?",
+    "choices": {
+      "A": "TN và FP",
+      "B": "TP và TN",
+      "C": "TP và FN",
+      "D": "TP và FP"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "Precision = TP / (TP + FP)."
+  },
+  {
+    "id": "Q98360",
+    "chapter": 8,
+    "question": "Recall dùng các thành phần nào của ma trận nhầm lẫn?",
+    "choices": {
+      "A": "TP và FP",
+      "B": "FP và FN",
+      "C": "TN và FN",
+      "D": "TP và FN"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "Recall = TP / (TP + FN)."
+  },
+  {
+    "id": "Q98361",
+    "chapter": 8,
+    "question": "Vì sao RMSE thuận tiện hơn MSE khi diễn giải đơn vị?",
+    "choices": {
+      "A": "RMSE luôn nhỏ hơn MSE.",
+      "B": "Căn bậc hai đưa sai số về cùng đơn vị với biến mục tiêu.",
+      "C": "RMSE dùng riêng cho phân loại.",
+      "D": "RMSE không chịu ảnh hưởng của ngoại lai."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98362",
+    "chapter": 8,
+    "question": "Trong mô hình dự đoán giá xe cũ, đâu là đầu vào và đầu ra?",
+    "choices": {
+      "A": "Người bán và người mua.",
+      "B": "Đầu vào giống đầu ra.",
+      "C": "Thông tin xe là đầu vào, giá dự đoán là đầu ra.",
+      "D": "Giá xe là đầu vào, năm sản xuất là đầu ra."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98363",
+    "chapter": 8,
+    "question": "Vì sao dự đoán giá nhà chính xác là bài toán hồi quy thay vì phân loại?",
+    "choices": {
+      "A": "Phân loại chậm hơn.",
+      "B": "Giá nhà quan trọng.",
+      "C": "Mục tiêu là giá trị số trên một thang liên tục.",
+      "D": "Dữ liệu giá nhà thường bị thiếu."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "Nếu đổi mục tiêu thành một khoảng giá, bài toán mới có thể được mô hình hóa dưới dạng phân loại."
+  },
+  {
+    "id": "Q98364",
+    "chapter": 8,
+    "question": "Tại sao thường cần scaling cho KNN?",
+    "choices": {
+      "A": "Không cần xét thang đo.",
+      "B": "KNN dựa vào khoảng cách nên đặc trưng biên độ lớn có thể lấn át phần còn lại.",
+      "C": "Chỉ để tăng tốc.",
+      "D": "KNN ưu tiên số âm."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98365",
+    "chapter": 8,
+    "question": "Mục đích chia train và test là gì?",
+    "choices": {
+      "A": "Tiết kiệm bộ nhớ.",
+      "B": "Làm đẹp báo cáo.",
+      "C": "Đánh giá khả năng dự đoán trên dữ liệu chưa được dùng để học.",
+      "D": "Giúp mô hình học nhanh."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98366",
+    "chapter": 8,
+    "question": "Tại sao cây quyết định thông thường không cần scale dữ liệu?",
+    "choices": {
+      "A": "Vì thông minh hơn.",
+      "B": "Vì tự scaling.",
+      "C": "Vì chọn ngưỡng trên từng đặc trưng thay vì gộp khoảng cách.",
+      "D": "Vì mọi cây đều dùng Gini."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98367",
+    "chapter": 8,
+    "question": "Vì sao MAE ít nhạy với sai số ngoại lai hơn MSE?",
+    "choices": {
+      "A": "MAE chỉ dùng phân loại.",
+      "B": "MAE luôn bằng 0.",
+      "C": "MAE lấy trị tuyệt đối và không bình phương sai số.",
+      "D": "MAE cũng bình phương sai số."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98368",
+    "chapter": 8,
+    "question": "Tại sao test không được tham gia huấn luyện?",
+    "choices": {
+      "A": "Vì test có lỗi.",
+      "B": "Vì thiếu bộ nhớ.",
+      "C": "Vì test không quan trọng.",
+      "D": "Để tránh rò rỉ dữ liệu và giữ đánh giá độc lập."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98369",
+    "chapter": 8,
+    "question": "Vì sao overfitting là vấn đề?",
+    "choices": {
+      "A": "Vì dữ liệu cũ không quan trọng.",
+      "B": "Vì máy tính không thích ghi nhớ.",
+      "C": "Chỉ vì tốn bộ nhớ.",
+      "D": "Vì học thuộc mẫu cũ có thể làm khả năng tổng quát hóa kém."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98370",
+    "chapter": 8,
+    "question": "Vì sao tăng dữ liệu bằng các biến thể hợp lý có thể giảm overfitting?",
+    "choices": {
+      "A": "Vì giảm số tham số.",
+      "B": "Vì làm chương trình chạy chậm.",
+      "C": "Vì giúp học quy luật chung từ nhiều biến thể.",
+      "D": "Vì luôn tăng nhiễu."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98371",
+    "chapter": 8,
+    "question": "Với dữ liệu độc lập không có thứ tự thời gian, vì sao shuffle trước khi chia train/test có ích?",
+    "choices": {
+      "A": "Xóa dữ liệu lỗi.",
+      "B": "Tránh tập bị lệch do thứ tự sắp sẵn.",
+      "C": "Đọc tệp nhanh hơn.",
+      "D": "Làm dữ liệu đẹp hơn."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "Với dữ liệu chuỗi thời gian hoặc các mẫu cùng nhóm, cần tách theo thời gian hoặc theo nhóm thay vì xáo trộn tùy ý."
+  },
+  {
+    "id": "Q98372",
+    "chapter": 8,
+    "question": "Khi nào dùng tập test?",
+    "choices": {
+      "A": "Sau khi chốt huấn luyện, để đánh giá hiệu suất cuối.",
+      "B": "Trong lúc cập nhật tham số mô hình.",
+      "C": "Bất kỳ lúc nào để chọn mô hình.",
+      "D": "Trước khi có dữ liệu."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98373",
+    "chapter": 8,
+    "question": "Trong các thuật toán sau, thuật toán nào có thể hưởng lợi từ scaling khi tối ưu theo gradient?",
+    "choices": {
+      "A": "Linear Regression",
+      "B": "Decision Tree",
+      "C": "Random Forest",
+      "D": "Naive Bayes"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "LMS chọn A. Đây không phải yêu cầu bắt buộc của mọi triển khai hồi quy tuyến tính."
+  },
+  {
+    "id": "Q98374",
+    "chapter": 8,
+    "question": "Trong các lựa chọn sau, mô hình nào thường không cần scaling đặc trưng?",
+    "choices": {
+      "A": "KNN",
+      "B": "Logistic Regression",
+      "C": "Decision Tree",
+      "D": "Linear Regression"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98375",
+    "chapter": 8,
+    "question": "Tình huống nào thuộc phân loại?",
+    "choices": {
+      "A": "Gom nhóm khách hàng.",
+      "B": "Dự đoán doanh thu tháng sau.",
+      "C": "Gán nhãn ảnh X-quang Bình thường hay Có bệnh.",
+      "D": "Dự đoán một giá trị IQ."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98376",
+    "chapter": 8,
+    "question": "True Negative là trường hợp nào?",
+    "choices": {
+      "A": "Thực tế dương, dự đoán dương.",
+      "B": "Dự đoán sai lớp âm.",
+      "C": "Dự đoán sai lớp dương.",
+      "D": "Thực tế âm, dự đoán âm."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98377",
+    "chapter": 8,
+    "question": "TP + TN + FP + FN bằng gì?",
+    "choices": {
+      "A": "Số mẫu được đánh giá.",
+      "B": "Số đặc trưng.",
+      "C": "Luôn là 100.",
+      "D": "Luôn là 0."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98378",
+    "chapter": 8,
+    "question": "True Positive là trường hợp nào?",
+    "choices": {
+      "A": "Thực tế dương, dự đoán dương.",
+      "B": "Thực tế âm, dự đoán dương.",
+      "C": "Thực tế dương, dự đoán âm.",
+      "D": "Thực tế âm, dự đoán âm."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98379",
+    "chapter": 8,
+    "question": "Nếu ưu tiên giảm số người bệnh bị bỏ sót trong mô hình sàng lọc, tập trung chỉ số nào?",
+    "choices": {
+      "A": "Recall",
+      "B": "Accuracy",
+      "C": "R²",
+      "D": "Precision"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98380",
+    "chapter": 8,
+    "question": "Khi dự đoán giá nhà, diện tích và số phòng là gì, còn giá nhà thực tế là gì?",
+    "choices": {
+      "A": "Cả hai loại là nhãn.",
+      "B": "Đầu vào là nhãn, giá là đặc trưng.",
+      "C": "Cả hai loại là đặc trưng.",
+      "D": "Đầu vào là đặc trưng, giá là nhãn."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98381",
+    "chapter": 8,
+    "question": "Sai số train giảm nhưng sai số test tăng theo độ phức tạp mô hình báo hiệu gì?",
+    "choices": {
+      "A": "Tập test bị sai.",
+      "B": "Overfitting.",
+      "C": "Học tốt hơn trên mọi dữ liệu.",
+      "D": "Underfitting."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98382",
+    "chapter": 8,
+    "question": "Ứng dụng nào có thể dùng học không giám sát theo mô tả?",
+    "choices": {
+      "A": "Nhận diện thư rác từ nhãn.",
+      "B": "Gom nhóm khách theo lịch sử mua để gợi ý sản phẩm.",
+      "C": "Dự đoán giá cổ phiếu ngày mai.",
+      "D": "Nhận diện khuôn mặt theo tên đã gắn nhãn."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98383",
+    "chapter": 8,
+    "question": "Máy quét sân bay báo động dù không có vật cấm. Đây là gì?",
+    "choices": {
+      "A": "True Positive",
+      "B": "True Negative",
+      "C": "False Negative",
+      "D": "False Positive"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98384",
+    "chapter": 8,
+    "question": "Trong KNeighborsClassifier, weights='distance' khác weights='uniform' thế nào?",
+    "choices": {
+      "A": "Láng giềng gần có ảnh hưởng lớn hơn.",
+      "B": "Tăng tốc phép tính khoảng cách.",
+      "C": "Tự scale dữ liệu.",
+      "D": "Mọi láng giềng có trọng số bằng nhau."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98385",
+    "chapter": 8,
+    "question": "Huấn luyện một mô hình theo hàm mất mát thường là quá trình gì?",
+    "choices": {
+      "A": "Tìm tham số để giảm sai số huấn luyện.",
+      "B": "Nạp tri thức vào RAM.",
+      "C": "Kết nối Internet.",
+      "D": "Viết if-else cho mọi trường hợp."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98386",
+    "chapter": 8,
+    "question": "Bước nào thường giúp phát hiện dữ liệu thiếu hoặc ngoại lai trước huấn luyện?",
+    "choices": {
+      "A": "Huấn luyện mô hình.",
+      "B": "Khám phá và phân tích dữ liệu.",
+      "C": "Triển khai.",
+      "D": "Đánh giá mô hình."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98387",
+    "chapter": 8,
+    "question": ".fit(X_train, y_train) trong scikit-learn làm gì?",
+    "choices": {
+      "A": "Chia dữ liệu.",
+      "B": "Dự đoán.",
+      "C": "Huấn luyện mô hình trên train.",
+      "D": "Đánh giá accuracy."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98388",
+    "chapter": 8,
+    "question": "Người thực sự bệnh nhưng xét nghiệm cho kết quả âm là gì?",
+    "choices": {
+      "A": "True Positive",
+      "B": "False Negative",
+      "C": "True Negative",
+      "D": "False Positive"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98389",
+    "chapter": 8,
+    "question": "Tỷ lệ chia train/test 80/20 nghĩa là gì?",
+    "choices": {
+      "A": "Bỏ 80%, dùng 20%.",
+      "B": "80% dùng train, 20% dùng test.",
+      "C": "Chia thành 80 nhóm và 20 nhóm.",
+      "D": "80% dùng test, 20% dùng train."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98390",
+    "chapter": 8,
+    "question": "Bài toán nào không phải hồi quy?",
+    "choices": {
+      "A": "Dự đoán thời gian đi lại.",
+      "B": "Dự đoán lượng mưa.",
+      "C": "Dự đoán điểm số.",
+      "D": "Dự đoán đậu hoặc rớt."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC8",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
   }
 ]

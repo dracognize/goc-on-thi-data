@@ -8957,5 +8957,957 @@
     "duplicateOf": null,
     "explanation": "Tuple gồm chuỗi và số nguyên hashable nên dùng làm khóa được. List, set và dict thường không hashable.",
     "status": "active"
+  },
+  {
+    "id": "Q97901",
+    "chapter": 2,
+    "question": "Toán tử is trong Python dùng để làm gì?",
+    "choices": {
+      "A": "Kiểm tra hai biến có tham chiếu cùng một đối tượng",
+      "B": "So sánh địa chỉ IP của biến",
+      "C": "So sánh giá trị giữa hai biến",
+      "D": "Kiểm tra hai biến có cùng kiểu hay không"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97902",
+    "chapter": 2,
+    "question": "Khi cài đặt Python, phần mềm nào có thể dùng để viết và chạy mã?",
+    "choices": {
+      "A": "IDLE",
+      "B": "Photoshop",
+      "C": "Excel",
+      "D": "Firefox"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97903",
+    "chapter": 2,
+    "question": "Tại sao Python thường được gọi là ngôn ngữ thông dịch?",
+    "choices": {
+      "A": "Mã chạy qua trình thông dịch thay vì phải tự tạo tệp thực thi trước.",
+      "B": "Vì được viết bằng tiếng Python",
+      "C": "Vì người dùng phải biên dịch trước khi chạy.",
+      "D": "Vì không chạy được trên Windows"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "CPython thường biên dịch mã nguồn sang bytecode rồi thực thi qua máy ảo."
+  },
+  {
+    "id": "Q97904",
+    "chapter": 2,
+    "question": "Python 3 có gì khác cơ bản với Python 2?",
+    "choices": {
+      "A": "Không hỗ trợ hướng đối tượng.",
+      "B": "print() là hàm, cần dấu ngoặc khi gọi.",
+      "C": "Dùng dấu ngoặc vuông để in dữ liệu.",
+      "D": "print là một biểu thức trong Python 2."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97905",
+    "chapter": 2,
+    "question": "Cách viết nào dùng cú pháp câu lệnh print không có ngoặc của Python 2?",
+    "choices": {
+      "A": "print \"Hello World\"",
+      "B": "print(\"Hello World\")",
+      "C": "printf(\"Hello World\")",
+      "D": "echo \"Hello World\""
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "Python 2 cũng chấp nhận print(\"Hello World\") trong ví dụ này. A minh họa cú pháp câu lệnh không có ngoặc."
+  },
+  {
+    "id": "Q97906",
+    "chapter": 2,
+    "question": "Tại sao Python được gọi là ngôn ngữ định kiểu động?",
+    "choices": {
+      "A": "Kiểu xác định lúc biên dịch.",
+      "B": "Phải khai báo kiểu trước khi gán.",
+      "C": "Tên có thể được gán lại cho đối tượng thuộc kiểu khác lúc chạy.",
+      "D": "Một biến chỉ nhận một kiểu trong toàn chương trình."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97907",
+    "chapter": 2,
+    "question": "Cách gán biến nào đúng trong Python?",
+    "choices": {
+      "A": "var x = 5",
+      "B": "x = 5",
+      "C": "int x = 5",
+      "D": "let x = 5"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97908",
+    "chapter": 2,
+    "question": "Kết quả của \"a\" in \"apple\" là gì?",
+    "choices": {
+      "A": "None",
+      "B": "False",
+      "C": "Error",
+      "D": "True"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97909",
+    "chapter": 2,
+    "question": "Hàm input() trong Python 3 mặc định trả kiểu gì?",
+    "choices": {
+      "A": "bool",
+      "B": "int",
+      "C": "float",
+      "D": "str"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97910",
+    "chapter": 2,
+    "question": "Cú pháp nào in Hello World trong Python 3?",
+    "choices": {
+      "A": "printf(\"Hello World\")",
+      "B": "echo \"Hello World\"",
+      "C": "print \"Hello World\"",
+      "D": "print(\"Hello World\")"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97911",
+    "chapter": 2,
+    "question": "Với a = [1, 2, 3] và b = [1, 2, 3], kết quả của a is not b là gì?",
+    "choices": {
+      "A": "Lỗi vì is not không dùng được cho list.",
+      "B": "False vì a và b cùng kiểu.",
+      "C": "False vì a và b cùng giá trị.",
+      "D": "True vì a và b là hai đối tượng khác nhau."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97912",
+    "chapter": 2,
+    "question": "Khi chạy x = 10 rồi x = \"Chào bạn\", điều gì xảy ra?",
+    "choices": {
+      "A": "SyntaxError.",
+      "B": "Hợp lệ, x tham chiếu đối tượng str.",
+      "C": "Lỗi vì x đã là int.",
+      "D": "Hợp lệ nhưng x vẫn là int."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97913",
+    "chapter": 2,
+    "question": "Đọc dữ liệu người dùng trong Python 3 bằng hàm nào?",
+    "choices": {
+      "A": "input()",
+      "B": "scanf()",
+      "C": "raw_input()",
+      "D": "gets()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97914",
+    "chapter": 2,
+    "question": "Cú pháp nào gán giá trị 0 cho nhiều biến trong một dòng?",
+    "choices": {
+      "A": "x == y == z == 0",
+      "B": "x equals y equals z equals 0",
+      "C": "x = y = z = 0",
+      "D": "x : y : z = 0"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97915",
+    "chapter": 2,
+    "question": "Khi chạy x = 100 rồi x = \"Data\", x thay đổi thế nào?",
+    "choices": {
+      "A": "Ô nhớ chứa số 100 bị đè bằng chuỗi.",
+      "B": "Tên x chuyển từ tham chiếu số 100 sang tham chiếu chuỗi Data.",
+      "C": "Lỗi do hai kiểu có kích thước khác nhau.",
+      "D": "x trở thành list gồm cả hai đối tượng."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97916",
+    "chapter": 2,
+    "question": "Biểu thức 3 ** 2 trả về gì?",
+    "choices": {
+      "A": "6",
+      "B": "5",
+      "C": "9",
+      "D": "8"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97917",
+    "chapter": 2,
+    "question": "Phát biểu nào về Python là sai?",
+    "choices": {
+      "A": "Python che giấu chi tiết quản lý bộ nhớ mức thấp.",
+      "B": "Số, chuỗi, hàm và lớp là các đối tượng.",
+      "C": "Python không hỗ trợ lập trình hướng đối tượng.",
+      "D": "Thông thường người dùng chạy mã qua trình thông dịch mà không tự tạo tệp .exe."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97918",
+    "chapter": 2,
+    "question": "Biến trong Python có thể làm gì?",
+    "choices": {
+      "A": "Không đổi giá trị được.",
+      "B": "Chỉ chứa số nguyên.",
+      "C": "Phải khai báo kiểu trước.",
+      "D": "Tham chiếu đối tượng thuộc kiểu khác sau khi gán lại."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97919",
+    "chapter": 2,
+    "question": "Tệp mã nguồn Python thường dùng đuôi nào?",
+    "choices": {
+      "A": ".txt",
+      "B": ".exe",
+      "C": ".py",
+      "D": ".java"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97920",
+    "chapter": 2,
+    "question": "Python được biết đến vì đặc điểm nào?",
+    "choices": {
+      "A": "Chỉ dùng làm web.",
+      "B": "Cần tự biên dịch trước khi chạy.",
+      "C": "Dễ đọc và thân thiện với người mới.",
+      "D": "Phức tạp và khó sử dụng."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97921",
+    "chapter": 2,
+    "question": "Hàm print() trong Python có thể in gì?",
+    "choices": {
+      "A": "Chỉ biến.",
+      "B": "Chỉ chuỗi.",
+      "C": "Chỉ số nguyên.",
+      "D": "Các đối tượng thuộc nhiều kiểu khác nhau."
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97922",
+    "chapter": 2,
+    "question": "Ai tạo ra Python?",
+    "choices": {
+      "A": "Guido van Rossum",
+      "B": "Dennis Ritchie",
+      "C": "Bjarne Stroustrup",
+      "D": "James Gosling"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97923",
+    "chapter": 2,
+    "question": "Khối lệnh trong Python thường được đánh dấu bằng gì?",
+    "choices": {
+      "A": "Không có quy tắc.",
+      "B": "Dấu chấm phẩy.",
+      "C": "Dấu hai chấm và thụt lề.",
+      "D": "Dấu ngoặc nhọn."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97924",
+    "chapter": 2,
+    "question": "Với a, b, c = 1, \"Hello\", 3.14, kiểu dữ liệu lần lượt là gì?",
+    "choices": {
+      "A": "SyntaxError",
+      "B": "str, str, str",
+      "C": "int, str, float",
+      "D": "int, int, int"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97925",
+    "chapter": 2,
+    "question": "Toán tử not in dùng làm gì?",
+    "choices": {
+      "A": "Lặp qua một chuỗi không chứa ký tự.",
+      "B": "Kiểm tra một phần tử không thuộc đối tượng được xét.",
+      "C": "Xóa phần tử khỏi list.",
+      "D": "Đảo chiều so sánh số."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W2",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98001",
+    "chapter": 2,
+    "question": "Điều gì xác định các dòng thuộc cùng một khối lệnh sau if hoặc for?",
+    "choices": {
+      "A": "Dấu ngoặc nhọn {}",
+      "B": "Dấu chấm phẩy",
+      "C": "Mức thụt lề",
+      "D": "Dấu ngoặc đơn ()"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98002",
+    "chapter": 2,
+    "question": "Vòng lặp nào lặp từ 0 đến 4?",
+    "choices": {
+      "A": "for i from 0 to 4:",
+      "B": "for i in range(0, 4):",
+      "C": "for i in 5:",
+      "D": "for i in range(5):"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98003",
+    "chapter": 2,
+    "question": "Lệnh nào tạo set rỗng s?",
+    "choices": {
+      "A": "s = set()",
+      "B": "s = {}",
+      "C": "s = ()",
+      "D": "s = set(,)"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98004",
+    "chapter": 2,
+    "question": "Cú pháp nào kiểm tra 'apple' không có trong list fruits?",
+    "choices": {
+      "A": "'apple' != fruits",
+      "B": "'apple' not in fruits",
+      "C": "fruits not in 'apple'",
+      "D": "'apple' is not fruits"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98005",
+    "chapter": 2,
+    "question": "Cú pháp nào tạo set rỗng?",
+    "choices": {
+      "A": "set()",
+      "B": "{}",
+      "C": "[]",
+      "D": "()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98006",
+    "chapter": 2,
+    "question": "Cú pháp f-string nào chèn đúng name và age?",
+    "choices": {
+      "A": "'Xin chào, tôi là' + name + 'và tôi' + age + 'tuổi'",
+      "B": "f'Xin chào, tôi là {name} và tôi {age} tuổi'",
+      "C": "'Xin chào, tôi là {name} và tôi {age} tuổi'",
+      "D": "f'Xin chào, tôi là name và tôi age tuổi'"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98007",
+    "chapter": 2,
+    "question": "Điểm khác biệt chính giữa list và tuple là gì?",
+    "choices": {
+      "A": "list không có phần tử trùng, tuple có.",
+      "B": "list có thể thay đổi, tuple bất biến.",
+      "C": "list có thứ tự, tuple không.",
+      "D": "list dùng ngoặc đơn, tuple dùng ngoặc vuông."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98008",
+    "chapter": 2,
+    "question": "Hàm nào in dữ liệu ra màn hình?",
+    "choices": {
+      "A": "output()",
+      "B": "print()",
+      "C": "input()",
+      "D": "console.log()"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98009",
+    "chapter": 2,
+    "question": "Cú pháp nào lấy tuple từ phần tử thứ hai đến hết?",
+    "choices": {
+      "A": "my_tuple[:1]",
+      "B": "my_tuple[1]",
+      "C": "my_tuple[1:]",
+      "D": "my_tuple[2:]"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98010",
+    "chapter": 2,
+    "question": "Lặp qua cả khóa và giá trị của my_dict bằng cách nào?",
+    "choices": {
+      "A": "for key in my_dict:",
+      "B": "for key in my_dict.keys() and value in my_dict.values():",
+      "C": "for key, value in my_dict:",
+      "D": "for key, value in my_dict.items():"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98011",
+    "chapter": 2,
+    "question": "my_tuple = (1, 2, 3), sau đó gán my_tuple[1] = 5 sẽ bị lỗi gì?",
+    "choices": {
+      "A": "TypeError",
+      "B": "IndexError",
+      "C": "ValueError",
+      "D": "SyntaxError"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98012",
+    "chapter": 2,
+    "question": "Lát cắt nào trả một bản sao nông của toàn bộ list?",
+    "choices": {
+      "A": "my_list[::]",
+      "B": "my_list[0]",
+      "C": "my_list[:0]",
+      "D": "my_list[:-1]"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98013",
+    "chapter": 2,
+    "question": "Lấy giá trị 30 trong my_list = [10, 20, 30, 40] bằng lệnh nào?",
+    "choices": {
+      "A": "my_list(30)",
+      "B": "my_list[2]",
+      "C": "my_list.get(30)",
+      "D": "my_list[3]"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98014",
+    "chapter": 2,
+    "question": "Phát biểu nào về input() là đúng?",
+    "choices": {
+      "A": "Có thể nhận một chuỗi lời nhắc.",
+      "B": "Tự chuyển dữ liệu nhập thành int.",
+      "C": "Dùng để in dữ liệu ra màn hình.",
+      "D": "Báo lỗi nếu nhập một chuỗi."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98015",
+    "chapter": 2,
+    "question": "Với my_string = 'Hello', print(my_string[-1]) in gì?",
+    "choices": {
+      "A": "5",
+      "B": "o",
+      "C": "Lỗi",
+      "D": "H"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98016",
+    "chapter": 2,
+    "question": "Khi nào nên dùng tuple thay list?",
+    "choices": {
+      "A": "Khi cần truy cập theo chỉ mục.",
+      "B": "Khi cần thêm hoặc xóa thường xuyên.",
+      "C": "Khi muốn cấu trúc dãy không thay đổi.",
+      "D": "Khi muốn sắp xếp phần tử."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98017",
+    "chapter": 2,
+    "question": "Kiểu của {'a': 1, 'b': 2} là gì?",
+    "choices": {
+      "A": "set",
+      "B": "list",
+      "C": "tuple",
+      "D": "dictionary"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98018",
+    "chapter": 2,
+    "question": "Lệnh nào thêm 3 vào cuối my_list = [1, 2]?",
+    "choices": {
+      "A": "my_list.insert(3)",
+      "B": "my_list.add(3)",
+      "C": "my_list[2] = 3",
+      "D": "my_list.append(3)"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98019",
+    "chapter": 2,
+    "question": "lambda x: x * 2 tương đương hàm nào?",
+    "choices": {
+      "A": "def func(x, y): return x * y",
+      "B": "def func(): return x * 2",
+      "C": "def func(x): return x * 2",
+      "D": "def func(x): print(x * 2)"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98020",
+    "chapter": 2,
+    "question": "Cú pháp nào đảo ngược s = \"abcde\"?",
+    "choices": {
+      "A": "s[-1:]",
+      "B": "s[1:-1]",
+      "C": "s[::-1]",
+      "D": "s[::]"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98021",
+    "chapter": 2,
+    "question": "Cách khai báo hàm say_hello không có tham số là gì?",
+    "choices": {
+      "A": "def say_hello():",
+      "B": "say_hello = def():",
+      "C": "function say_hello():",
+      "D": "def say_hello()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98022",
+    "chapter": 2,
+    "question": "Đặc điểm nào của set khác với list?",
+    "choices": {
+      "A": "Có thứ tự vị trí.",
+      "B": "Không chứa phần tử trùng.",
+      "C": "Cho phép phần tử trùng.",
+      "D": "Có thể thay đổi."
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98023",
+    "chapter": 2,
+    "question": "Vòng lặp nào thường dùng khi chưa biết trước số lần lặp?",
+    "choices": {
+      "A": "for",
+      "B": "switch",
+      "C": "if",
+      "D": "while"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98024",
+    "chapter": 2,
+    "question": "my_list[-2:] với my_list = [10, 20, 30, 40] trả gì?",
+    "choices": {
+      "A": "[10, 20]",
+      "B": "[40]",
+      "C": "[30, 40]",
+      "D": "[10, 20, 30]"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98025",
+    "chapter": 2,
+    "question": "Kiểu nào lưu tập hợp phần tử duy nhất?",
+    "choices": {
+      "A": "list",
+      "B": "set",
+      "C": "dictionary",
+      "D": "tuple"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC2-W3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
   }
 ]

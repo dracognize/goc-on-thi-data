@@ -8232,5 +8232,481 @@
     "confidence": "da-duyet",
     "duplicateOf": null,
     "status": "active"
+  },
+  {
+    "id": "Q97801",
+    "chapter": 1,
+    "question": "Việc hiểu các nguyên lý khoa học dữ liệu giúp doanh nghiệp đạt được gì?",
+    "choices": {
+      "A": "Giảm sự phụ thuộc vào dữ liệu",
+      "B": "Phát hiện cơ hội, phòng tránh rủi ro và ra quyết định dữ liệu hóa",
+      "C": "Tăng cường quyết định dựa trên trực giác",
+      "D": "Loại bỏ hoàn toàn chuyên gia dữ liệu"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97802",
+    "chapter": 1,
+    "question": "Python được ưa chuộng trong khoa học dữ liệu vì lý do nào?",
+    "choices": {
+      "A": "Chỉ chạy nhanh hơn các ngôn ngữ khác",
+      "B": "Có nhiều thư viện hỗ trợ phân tích và học máy",
+      "C": "Không cần học thuật toán cũng lập trình được",
+      "D": "Chỉ vì cú pháp ngắn gọn"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97803",
+    "chapter": 1,
+    "question": "Hồ dữ liệu (data lake) khác với kho dữ liệu ở điểm nào?",
+    "choices": {
+      "A": "Không hỗ trợ phân tích",
+      "B": "Không thể mở rộng",
+      "C": "Chỉ lưu dữ liệu có cấu trúc",
+      "D": "Lưu trữ dữ liệu thô ở nhiều định dạng"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97804",
+    "chapter": 1,
+    "question": "Yếu tố nào cần chú ý khi thu thập dữ liệu?",
+    "choices": {
+      "A": "Quy định pháp lý và đạo đức về quyền riêng tư",
+      "B": "Lựa chọn thuật toán học máy",
+      "C": "Trực quan hóa dữ liệu",
+      "D": "Tối ưu hóa hiệu suất mô hình"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97805",
+    "chapter": 1,
+    "question": "Financial Data Analyst chịu trách nhiệm gì?",
+    "choices": {
+      "A": "Xây dựng pipeline dữ liệu",
+      "B": "Trực quan hóa hành vi người dùng",
+      "C": "Dự báo tài chính và phân tích báo cáo",
+      "D": "Triển khai mô hình học máy"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97806",
+    "chapter": 1,
+    "question": "Học máy khác với lập trình truyền thống như thế nào?",
+    "choices": {
+      "A": "Không cần kiểm thử",
+      "B": "Học từ dữ liệu thay vì được lập trình rõ ràng",
+      "C": "Viết các câu lệnh phức tạp hơn",
+      "D": "Không cần dữ liệu đầu vào"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97807",
+    "chapter": 1,
+    "question": "Yếu tố nào quan trọng khi đánh giá mô hình?",
+    "choices": {
+      "A": "Tốc độ triển khai mô hình",
+      "B": "Mức độ phức tạp của thuật toán",
+      "C": "Mức độ khả giải và ý nghĩa thực tiễn",
+      "D": "Số lượng nguồn dữ liệu"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97808",
+    "chapter": 1,
+    "question": "Product Analyst phân tích dữ liệu gì?",
+    "choices": {
+      "A": "Dữ liệu thời gian thực từ IoT",
+      "B": "Hành vi người dùng trên nền tảng số",
+      "C": "Dữ liệu giao dịch ngân hàng",
+      "D": "Dữ liệu mô hình học máy"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "LMS chấm C. Về chuyên môn, B mô tả vai trò Product Analyst nói chung. Dữ liệu giao dịch ngân hàng chỉ là một ví dụ trong lĩnh vực tài chính."
+  },
+  {
+    "id": "Q97809",
+    "chapter": 1,
+    "question": "Mục tiêu của bước khai phá dữ liệu là gì?",
+    "choices": {
+      "A": "Làm sạch dữ liệu",
+      "B": "Xác định xu hướng, mối tương quan và giá trị ngoại lệ",
+      "C": "Triển khai mô hình vào thực tiễn",
+      "D": "Xây dựng mô hình dự đoán"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97810",
+    "chapter": 1,
+    "question": "Vai trò chính của nhà khoa học dữ liệu là gì?",
+    "choices": {
+      "A": "Quản lý cơ sở hạ tầng mạng",
+      "B": "Chỉ thiết kế giao diện người dùng",
+      "C": "Chỉ lập trình ứng dụng",
+      "D": "Phân tích, trích xuất và tạo giá trị từ dữ liệu"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97811",
+    "chapter": 1,
+    "question": "Bước đầu tiên trong chu trình khai thác dữ liệu là gì?",
+    "choices": {
+      "A": "Xác định bài toán",
+      "B": "Xử lý dữ liệu",
+      "C": "Thu thập dữ liệu",
+      "D": "Xây dựng mô hình"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97812",
+    "chapter": 1,
+    "question": "JSON có đặc điểm gì?",
+    "choices": {
+      "A": "Sử dụng dấu phẩy làm phân tách",
+      "B": "Không tương thích với các ngôn ngữ lập trình",
+      "C": "Chứa dữ liệu dạng cặp khóa-giá trị",
+      "D": "Chỉ lưu trữ trong cơ sở dữ liệu quan hệ"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97813",
+    "chapter": 1,
+    "question": "Web scraping được dùng trong trường hợp nào?",
+    "choices": {
+      "A": "Lưu trữ dữ liệu trong cơ sở dữ liệu quan hệ",
+      "B": "Trích xuất dữ liệu từ trang web không có API",
+      "C": "Truy xuất dữ liệu qua API công khai",
+      "D": "Xử lý dữ liệu thời gian thực"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97814",
+    "chapter": 1,
+    "question": "Tại sao xác định nguồn sinh dữ liệu là nền móng của kỹ thuật dữ liệu?",
+    "choices": {
+      "A": "Tạo ra mô hình học máy",
+      "B": "Trực quan hóa dữ liệu",
+      "C": "Đảm bảo chất lượng đầu vào cho phân tích",
+      "D": "Thiết kế giao diện hệ thống"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97815",
+    "chapter": 1,
+    "question": "Việc giám sát mô hình sau triển khai có mục đích gì?",
+    "choices": {
+      "A": "Theo dõi hiệu suất và cập nhật mô hình",
+      "B": "Xây dựng mô hình mới",
+      "C": "Làm sạch dữ liệu",
+      "D": "Thu thập dữ liệu mới"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97816",
+    "chapter": 1,
+    "question": "Kỹ thuật dữ liệu hỗ trợ các nhà khoa học dữ liệu như thế nào?",
+    "choices": {
+      "A": "Quản lý lịch làm việc",
+      "B": "Cung cấp dữ liệu sạch và có cấu trúc để xây dựng mô hình",
+      "C": "Viết thuật toán cùng họ",
+      "D": "Cung cấp máy tính và địa điểm làm việc"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97817",
+    "chapter": 1,
+    "question": "Ví dụ nào là dữ liệu phi cấu trúc?",
+    "choices": {
+      "A": "Tệp CSV",
+      "B": "Tệp JSON",
+      "C": "Danh sách khách hàng trong SQL",
+      "D": "Hình ảnh và tệp PDF"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97818",
+    "chapter": 1,
+    "question": "Tại sao đánh giá mô hình trong kinh tế - kinh doanh cần xem xét ý nghĩa thực tiễn?",
+    "choices": {
+      "A": "Để giảm thời gian xử lý dữ liệu",
+      "B": "Để đảm bảo mô hình cải thiện hiệu quả kinh doanh",
+      "C": "Để loại bỏ kiến thức chuyên môn",
+      "D": "Để tăng độ phức tạp của thuật toán"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97819",
+    "chapter": 1,
+    "question": "Bước xác định bài toán trong kinh tế - kinh doanh khác với khoa học dữ liệu thông thường như thế nào?",
+    "choices": {
+      "A": "Tập trung vào độ chính xác kỹ thuật",
+      "B": "Yêu cầu sử dụng mô hình học sâu",
+      "C": "Gắn với mục tiêu kinh doanh và chiến lược",
+      "D": "Không cần kiến thức chuyên môn"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97820",
+    "chapter": 1,
+    "question": "Khoa học dữ liệu là lĩnh vực gì?",
+    "choices": {
+      "A": "Một công cụ kỹ thuật để xử lý dữ liệu",
+      "B": "Một lĩnh vực liên ngành kết hợp toán-thống kê, khoa học máy tính và kiến thức chuyên môn",
+      "C": "Một lĩnh vực chỉ liên quan đến thống kê",
+      "D": "Một lĩnh vực chỉ tập trung vào khoa học máy tính"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97821",
+    "chapter": 1,
+    "question": "Tư duy phân tích dữ liệu có vai trò gì trong ra quyết định?",
+    "choices": {
+      "A": "Tăng cường quyết định dựa trên cảm tính",
+      "B": "Tăng cường sử dụng trực giác",
+      "C": "Loại bỏ hoàn toàn kinh nghiệm cá nhân",
+      "D": "Định hình cách đặt câu hỏi, tổ chức phân tích và truyền đạt kết quả"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97822",
+    "chapter": 1,
+    "question": "Dữ liệu từ API của IMF hoặc World Bank thuộc loại nào?",
+    "choices": {
+      "A": "Dữ liệu phân tích thống kê",
+      "B": "Dữ liệu thời gian thực từ IoT",
+      "C": "Dữ liệu hình ảnh và video",
+      "D": "Dữ liệu vĩ mô về kinh tế, xã hội"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97823",
+    "chapter": 1,
+    "question": "Hệ thống nguồn thường được thiết kế với mục đích gì?",
+    "choices": {
+      "A": "Trực quan hóa báo cáo",
+      "B": "Ghi nhận dữ liệu ban đầu",
+      "C": "Phân tích dữ liệu",
+      "D": "Xây dựng mô hình học máy"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97824",
+    "chapter": 1,
+    "question": "Tại sao mô hình học máy trong kinh tế và kinh doanh lại ưu tiên khả năng giải thích?",
+    "choices": {
+      "A": "Vì không sử dụng được trong thực tế",
+      "B": "Vì độ chính xác luôn thấp",
+      "C": "Vì cần tuân thủ quy định và ra quyết định có trách nhiệm",
+      "D": "Vì không cần dự báo"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q97825",
+    "chapter": 1,
+    "question": "Quy trình ETL trong kỹ thuật dữ liệu có nghĩa là gì?",
+    "choices": {
+      "A": "Extract – Test – Load",
+      "B": "Extract – Transform – Load",
+      "C": "Estimate – Train – Launch",
+      "D": "Explore – Test – Learn"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC1-W1",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
   }
 ]

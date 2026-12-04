@@ -11421,5 +11421,579 @@
     "duplicateOf": null,
     "explanation": "Không gán trực tiếp phần tử của Index. Có thể dựng Index mới rồi gán cả chỉ số cho đối tượng.",
     "status": "active"
+  },
+  {
+    "id": "Q98101",
+    "chapter": 3,
+    "question": "Hai cấu trúc dữ liệu chính của pandas là gì?",
+    "choices": {
+      "A": "JSON và CSV",
+      "B": "Matrix và Vector",
+      "C": "List và Dict",
+      "D": "Series và DataFrame"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98102",
+    "chapter": 3,
+    "question": "Cách lấy ô có nhãn hàng 2 và nhãn cột \"B\" là gì?",
+    "choices": {
+      "A": "df[2,\"B\"]",
+      "B": "df[2].B",
+      "C": "df.iloc[2,1]",
+      "D": "df.loc[2,\"B\"]"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98103",
+    "chapter": 3,
+    "question": "NumPy chủ yếu dùng để làm gì?",
+    "choices": {
+      "A": "Tính toán số học và xử lý mảng",
+      "B": "Lập trình hướng đối tượng",
+      "C": "Xử lý văn bản",
+      "D": "Tạo giao diện người dùng"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98104",
+    "chapter": 3,
+    "question": "a + b với hai mảng NumPy cùng kích thước thực hiện phép gì?",
+    "choices": {
+      "A": "Nhân ma trận",
+      "B": "Cộng phần tử tương ứng",
+      "C": "Lỗi chương trình",
+      "D": "Ghép mảng"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98105",
+    "chapter": 3,
+    "question": "Đối tượng mảng chính của NumPy là gì?",
+    "choices": {
+      "A": "dict",
+      "B": "Series",
+      "C": "ndarray",
+      "D": "DataFrame"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98106",
+    "chapter": 3,
+    "question": "Hàm nào tạo số ngẫu nhiên đều trong khoảng [0,1)?",
+    "choices": {
+      "A": "np.random.uniform(low=1)",
+      "B": "np.random.rand()",
+      "C": "np.random.randint()",
+      "D": "np.random.randn()"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98107",
+    "chapter": 3,
+    "question": "np.where(a > 5) với một đối số trả gì?",
+    "choices": {
+      "A": "Ma trận toàn 0",
+      "B": "Các giá trị lớn hơn 5",
+      "C": "Các boolean tương ứng",
+      "D": "Chỉ số các phần tử thỏa a > 5"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98108",
+    "chapter": 3,
+    "question": "Hàm nào lưu mảng vào file .npy?",
+    "choices": {
+      "A": "np.save()",
+      "B": "np.export()",
+      "C": "np.write()",
+      "D": "np.load()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98109",
+    "chapter": 3,
+    "question": "Ufunc trong NumPy là gì?",
+    "choices": {
+      "A": "Hàm hoạt động theo từng phần tử của mảng",
+      "B": "Biến đặc biệt",
+      "C": "Loại vòng lặp",
+      "D": "Hàm đọc file"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98110",
+    "chapter": 3,
+    "question": "Lệnh nào tạo Series từ [1,2,3]?",
+    "choices": {
+      "A": "pd.Series{[1,2,3]}",
+      "B": "pd.Series([1,2,3])",
+      "C": "pd.DataFrame([1,2,3])",
+      "D": "pd.Series(1,2,3)"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98111",
+    "chapter": 3,
+    "question": "Cách tạo DataFrame từ dict {\"A\":[1,2], \"B\":[3,4]} là gì?",
+    "choices": {
+      "A": "pd.table({\"A\":[1,2], \"B\":[3,4]})",
+      "B": "pd.Series({\"A\":[1,2], \"B\":[3,4]})",
+      "C": "pd.DataFrame({\"A\":[1,2], \"B\":[3,4]})",
+      "D": "np.array({\"A\":[1,2], \"B\":[3,4]})"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98112",
+    "chapter": 3,
+    "question": "Pandas chủ yếu dùng để làm gì?",
+    "choices": {
+      "A": "Phân tích và xử lý dữ liệu dạng bảng",
+      "B": "Vẽ đồ thị",
+      "C": "Lập trình web",
+      "D": "Tạo số ngẫu nhiên"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98113",
+    "chapter": 3,
+    "question": "Lệnh nào lọc các hàng có cột A > 5 bằng .loc và mặt nạ boolean?",
+    "choices": {
+      "A": "df[\"A\"] > 5",
+      "B": "df.loc[df[\"A\"] > 5]",
+      "C": "df.query(\"A > 5\")",
+      "D": "df.get(\"A\") > 5"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "df.query(\"A > 5\") cũng lọc được các hàng tương ứng, nhưng dùng cú pháp khác."
+  },
+  {
+    "id": "Q98114",
+    "chapter": 3,
+    "question": "Cú pháp ngoặc vuông nào lấy Series cột A?",
+    "choices": {
+      "A": "df.get(\"A\")",
+      "B": "df.A",
+      "C": "df[\"A\"]",
+      "D": "df.column(\"A\")"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "df.get(\"A\") và df.A cũng có thể trả cùng cột trong trường hợp này."
+  },
+  {
+    "id": "Q98115",
+    "chapter": 3,
+    "question": "Index trong Series và DataFrame đóng vai trò gì?",
+    "choices": {
+      "A": "Không có ý nghĩa",
+      "B": "Giống biến toàn cục",
+      "C": "Thay dữ liệu chính",
+      "D": "Định danh phần tử hoặc hàng"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98116",
+    "chapter": 3,
+    "question": "Hàm nào sắp xếp các phần tử trong mảng?",
+    "choices": {
+      "A": "np.sort()",
+      "B": "np.rank()",
+      "C": "np.order()",
+      "D": "np.arrange()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98117",
+    "chapter": 3,
+    "question": "np.random.randint(1, 10, size=5) trả về gì?",
+    "choices": {
+      "A": "Một mảng 5 số nguyên ngẫu nhiên trong 1 đến 9",
+      "B": "Một số nguyên duy nhất trong 1 đến 9",
+      "C": "5 số thực trong 1 đến 10",
+      "D": "Lỗi chương trình"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98118",
+    "chapter": 3,
+    "question": "DataFrame trong pandas có thể hiểu là gì?",
+    "choices": {
+      "A": "Bảng dữ liệu 2 chiều gồm nhiều Series",
+      "B": "Một dict",
+      "C": "Một list 1 chiều",
+      "D": "Một mảng NumPy"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98119",
+    "chapter": 3,
+    "question": "Hàm nào tính căn bậc hai cho từng phần tử?",
+    "choices": {
+      "A": "np.power()",
+      "B": "np.sqrt()",
+      "C": "np.log()",
+      "D": "np.exp()"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98120",
+    "chapter": 3,
+    "question": "Mảng NumPy có đặc điểm gì?",
+    "choices": {
+      "A": "Không thể đổi kích thước.",
+      "B": "Luôn có nhiều dtype riêng.",
+      "C": "Có một dtype chung cho các phần tử.",
+      "D": "Chỉ dùng được số nguyên."
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98121",
+    "chapter": 3,
+    "question": "Lấy phần tử đầu tiên của a = np.array([10,20,30]) bằng cách nào?",
+    "choices": {
+      "A": "a[-1]",
+      "B": "a.first()",
+      "C": "a[0]",
+      "D": "a[1]"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98122",
+    "chapter": 3,
+    "question": "df.head(3) trả về gì?",
+    "choices": {
+      "A": "3 phần tử đầu tiên trong một Series",
+      "B": "Toàn bộ DataFrame",
+      "C": "3 cột đầu",
+      "D": "3 hàng đầu"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98123",
+    "chapter": 3,
+    "question": "Thuộc tính nào trả nhãn các cột DataFrame?",
+    "choices": {
+      "A": "df.index",
+      "B": "df.columns",
+      "C": "df.fields",
+      "D": "df.keys()"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "df.keys() cũng trả các nhãn cột, nhưng đó là phương thức."
+  },
+  {
+    "id": "Q98124",
+    "chapter": 3,
+    "question": "Dùng gì để xem thông tin tổng quát gồm kiểu cột và số giá trị hiện diện?",
+    "choices": {
+      "A": "df.info()",
+      "B": "df.summary()",
+      "C": "df.shape",
+      "D": "df.describe()"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98125",
+    "chapter": 3,
+    "question": "Hàm nào đọc mảng từ file .npy?",
+    "choices": {
+      "A": "np.read()",
+      "B": "np.open()",
+      "C": "np.load()",
+      "D": "np.import()"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98126",
+    "chapter": 3,
+    "question": "Nếu không truyền index khi tạo Series từ một list, pandas làm gì?",
+    "choices": {
+      "A": "Tạo RangeIndex bắt đầu từ 0.",
+      "B": "Dùng None làm mọi nhãn.",
+      "C": "Không tạo chỉ mục.",
+      "D": "Báo lỗi."
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98127",
+    "chapter": 3,
+    "question": "Một Series có thể xem như gì?",
+    "choices": {
+      "A": "Một ma trận",
+      "B": "Một bảng",
+      "C": "Mảng 2 chiều",
+      "D": "Một dãy dữ liệu một chiều có nhãn"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98128",
+    "chapter": 3,
+    "question": "Cách phổ biến để tạo mảng NumPy từ một list là gì?",
+    "choices": {
+      "A": "np.array(list)",
+      "B": "np.asarray(list)",
+      "C": "np.create(list)",
+      "D": "np.matrix(list)"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "np.asarray(list) cũng tạo ndarray từ list. LMS chọn cú pháp np.array() thường dùng trong bài."
+  },
+  {
+    "id": "Q98129",
+    "chapter": 3,
+    "question": "Với a = np.array([5,10,15,20]), a[1:3] cho gì?",
+    "choices": {
+      "A": "[20]",
+      "B": "[15,20]",
+      "C": "[5,10]",
+      "D": "[10,15]"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98130",
+    "chapter": 3,
+    "question": "df.tail() mặc định trả gì?",
+    "choices": {
+      "A": "Nhãn index cuối",
+      "B": "5 hàng cuối",
+      "C": "Một hàng cuối",
+      "D": "Các cột cuối"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC3",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
   }
 ]

@@ -643,6 +643,48 @@
       "name": "Quiz LMS Lec6 – Biến đổi và ghép dữ liệu",
       "procedure": "Đọc câu hỏi, chọn phương án rồi xem lời giải đối chiếu.",
       "theory": "Bộ luyện tập biên soạn từ quiz tương ứng. Đáp án được đối chiếu theo kiến thức chuyên môn."
+    },
+    {
+      "code": "LMS-LEC1-W1",
+      "chapter": 1,
+      "name": "Quiz LMS Lec1_W1 – Giới thiệu khoa học dữ liệu",
+      "procedure": "Chọn phương án rồi so với đáp án được công bố trên LMS.",
+      "theory": "Bộ luyện tập biên soạn từ bài xem lại trên LMS. Các chỗ đáp án công bố chưa khớp kiến thức được ghi chú tại câu hỏi."
+    },
+    {
+      "code": "LMS-LEC2-W2",
+      "chapter": 2,
+      "name": "Quiz LMS Lec2_W2 – Python tuần 2",
+      "procedure": "Chọn phương án rồi so với đáp án được công bố trên LMS.",
+      "theory": "Bộ luyện tập biên soạn từ bài xem lại trên LMS. Các chỗ đáp án công bố chưa khớp kiến thức được ghi chú tại câu hỏi."
+    },
+    {
+      "code": "LMS-LEC2-W3",
+      "chapter": 2,
+      "name": "Quiz LMS Lec2_W3 – Python tuần 3",
+      "procedure": "Chọn phương án rồi so với đáp án được công bố trên LMS.",
+      "theory": "Bộ luyện tập biên soạn từ bài xem lại trên LMS. Các chỗ đáp án công bố chưa khớp kiến thức được ghi chú tại câu hỏi."
+    },
+    {
+      "code": "LMS-LEC3",
+      "chapter": 3,
+      "name": "Quiz LMS Lec3 – NumPy và pandas",
+      "procedure": "Chọn phương án rồi so với đáp án được công bố trên LMS.",
+      "theory": "Bộ luyện tập biên soạn từ bài xem lại trên LMS. Các chỗ đáp án công bố chưa khớp kiến thức được ghi chú tại câu hỏi."
+    },
+    {
+      "code": "LMS-LEC7",
+      "chapter": 7,
+      "name": "Quiz LMS Lec7 – Trực quan hóa dữ liệu",
+      "procedure": "Chọn phương án rồi so với đáp án được công bố trên LMS.",
+      "theory": "Bộ luyện tập biên soạn từ bài xem lại trên LMS. Các chỗ đáp án công bố chưa khớp kiến thức được ghi chú tại câu hỏi."
+    },
+    {
+      "code": "LMS-LEC8",
+      "chapter": 8,
+      "name": "Quiz LMS Lec8 – Mô hình học máy",
+      "procedure": "Chọn phương án rồi so với đáp án được công bố trên LMS.",
+      "theory": "Bộ luyện tập biên soạn từ bài xem lại trên LMS. Các chỗ đáp án công bố chưa khớp kiến thức được ghi chú tại câu hỏi."
     }
   ]
 }

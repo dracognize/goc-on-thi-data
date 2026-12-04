@@ -9833,5 +9833,766 @@
     "confidence": "da-duyet",
     "duplicateOf": null,
     "status": "active"
+  },
+  {
+    "id": "Q98201",
+    "chapter": 7,
+    "question": "scatter = ax.scatter(x,y,c=z,cmap='viridis') dùng để làm gì?",
+    "choices": {
+      "A": "Vẽ pie",
+      "B": "Vẽ biểu đồ đường",
+      "C": "Tạo scatter plot với màu theo giá trị z",
+      "D": "Vẽ cột"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98202",
+    "chapter": 7,
+    "question": "Hàm nào lưu biểu đồ ra file?",
+    "choices": {
+      "A": "plt.write()",
+      "B": "plt.save()",
+      "C": "plt.savefig()",
+      "D": "plt.export()"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98203",
+    "chapter": 7,
+    "question": "ax.set_xlabel(\"X-axis\") dùng để làm gì?",
+    "choices": {
+      "A": "Thêm dữ liệu",
+      "B": "Đặt nhãn trục y",
+      "C": "Đặt nhãn trục x của subplot",
+      "D": "Hiển thị legend"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98204",
+    "chapter": 7,
+    "question": "ax.set_ylabel(\"Y-axis\") dùng để làm gì?",
+    "choices": {
+      "A": "Hiện legend",
+      "B": "Đặt nhãn trục x",
+      "C": "Đặt nhãn trục y",
+      "D": "Thêm dữ liệu"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98205",
+    "chapter": 7,
+    "question": "Yếu tố nào ảnh hưởng trực tiếp nhất đến diễn giải histogram?",
+    "choices": {
+      "A": "Độ rộng bin",
+      "B": "Vị trí chú giải",
+      "C": "Thứ tự sắp xếp các cột",
+      "D": "Màu sắc các cột"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98206",
+    "chapter": 7,
+    "question": "Hình nền nhiều chi tiết làm các cột khó nhìn vi phạm nguyên tắc nào?",
+    "choices": {
+      "A": "Có mục tiêu",
+      "B": "Trung thực",
+      "C": "Rõ ràng",
+      "D": "Khả dụng"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98207",
+    "chapter": 7,
+    "question": "plt.ylim(0,100) làm gì?",
+    "choices": {
+      "A": "Đặt nhãn trục x",
+      "B": "Đặt tiêu đề",
+      "C": "Giới hạn trục x",
+      "D": "Giới hạn trục y"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98208",
+    "chapter": 7,
+    "question": "plt.ylabel(\"Y-axis\") làm gì?",
+    "choices": {
+      "A": "Đặt nhãn trục x",
+      "B": "Đặt tiêu đề",
+      "C": "Thêm dữ liệu",
+      "D": "Đặt nhãn trục y"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98209",
+    "chapter": 7,
+    "question": "Lớp nào trong các lựa chọn sau biểu diễn Figure?",
+    "choices": {
+      "A": "plt.axes",
+      "B": "plt.Figure",
+      "C": "plt.subplot",
+      "D": "plt.plot"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98210",
+    "chapter": 7,
+    "question": "Tham số label trong plt.plot() dùng làm gì?",
+    "choices": {
+      "A": "Đặt nhãn trục y",
+      "B": "Đặt nhãn trục x",
+      "C": "Đặt kiểu đường",
+      "D": "Đặt nhãn cho chú giải"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98211",
+    "chapter": 7,
+    "question": "plt.xticks(rotation=45) làm gì?",
+    "choices": {
+      "A": "Thêm dữ liệu",
+      "B": "Thêm legend",
+      "C": "Xoay nhãn trục x 45 độ",
+      "D": "Thêm tiêu đề"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98212",
+    "chapter": 7,
+    "question": "plt.subplot(2,2,3) chọn bố cục nào?",
+    "choices": {
+      "A": "Lưới 2 hàng, 2 cột, vị trí 3",
+      "B": "Lưới 2 hàng, 3 cột",
+      "C": "Figure mới",
+      "D": "Lưới 3 hàng, 2 cột"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98213",
+    "chapter": 7,
+    "question": "ax.plot() khác plt.plot() ở điểm nào?",
+    "choices": {
+      "A": "Không khác",
+      "B": "ax.plot vẽ trên Axes chỉ định, plt.plot dùng Axes hiện hành qua pyplot",
+      "C": "ax.plot tự hiển thị còn plt.plot thì không",
+      "D": "plt.plot chỉ dùng cho scatter"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98214",
+    "chapter": 7,
+    "question": "Tham số marker='o' dùng làm gì?",
+    "choices": {
+      "A": "Đặt màu đường",
+      "B": "Đặt nhãn trục",
+      "C": "Đặt kiểu đường",
+      "D": "Đặt dấu điểm hình tròn"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98215",
+    "chapter": 7,
+    "question": "plt.subplots() trả về gì?",
+    "choices": {
+      "A": "Dữ liệu plot",
+      "B": "Figure và Axes",
+      "C": "Chỉ Axes",
+      "D": "Chỉ Figure"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98216",
+    "chapter": 7,
+    "question": "Tham số color trong các lệnh vẽ Matplotlib làm gì?",
+    "choices": {
+      "A": "Thay độ trong suốt",
+      "B": "Đặt kích thước điểm",
+      "C": "Chọn kiểu đường",
+      "D": "Đặt màu biểu đồ"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98217",
+    "chapter": 7,
+    "question": "plt.tight_layout() làm gì?",
+    "choices": {
+      "A": "Điều chỉnh bố cục để giảm chồng lấn giữa các subplot",
+      "B": "Thêm dữ liệu",
+      "C": "Xóa trục",
+      "D": "Thêm legend"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98218",
+    "chapter": 7,
+    "question": "Mục đích chính của boxplot là gì?",
+    "choices": {
+      "A": "Hiện tần suất tuyệt đối",
+      "B": "Hiện mật độ xác suất mượt",
+      "C": "Hiện quan hệ giữa hai biến liên tục",
+      "D": "Tóm tắt phân phối bằng trung vị, tứ phân vị và ngoại lai"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active",
+    "explanation": "LMS chấm C. Theo định nghĩa, D mô tả boxplot. Quan hệ giữa hai biến liên tục thường được vẽ bằng scatter plot."
+  },
+  {
+    "id": "Q98219",
+    "chapter": 7,
+    "question": "Hạn chế lớn nhất của pie chart là gì?",
+    "choices": {
+      "A": "Không dùng được cho tập nhỏ",
+      "B": "Khó so sánh tỷ lệ chính xác bằng mắt",
+      "C": "Matplotlib không hỗ trợ",
+      "D": "Không thể hiện được tỷ lệ phần trăm"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98220",
+    "chapter": 7,
+    "question": "Tham số linestyle='--' có tác dụng gì?",
+    "choices": {
+      "A": "Đổi nhãn",
+      "B": "Đổi sang nét đứt",
+      "C": "Đổi trục",
+      "D": "Đổi màu"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98221",
+    "chapter": 7,
+    "question": "Dữ liệu có thứ tự tăng dần như nhiệt độ phù hợp với thang màu nào?",
+    "choices": {
+      "A": "Các màu rời rạc không liên quan",
+      "B": "Hai màu đối lập mạnh",
+      "C": "Chỉ màu trung tính bất kỳ",
+      "D": "Thang tuần tự từ nhạt sang đậm"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98222",
+    "chapter": 7,
+    "question": "Biểu đồ đường vẽ các mốc thời gian khác khoảng cách thành cách đều và làm người xem hiểu sai tốc độ tăng. Nguyên tắc nào bị vi phạm?",
+    "choices": {
+      "A": "Có mục tiêu",
+      "B": "Rõ ràng",
+      "C": "Khả dụng",
+      "D": "Trung thực"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98223",
+    "chapter": 7,
+    "question": "plt.figure(figsize=(8,6)) làm gì?",
+    "choices": {
+      "A": "Đổi kiểu đường",
+      "B": "Thêm subplot",
+      "C": "Đổi màu",
+      "D": "Tạo Figure kích thước 8 × 6 inch"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98224",
+    "chapter": 7,
+    "question": "Hai histogram của cùng dữ liệu có hình dạng rất khác nhau. Nguyên nhân hợp lý nhất là gì?",
+    "choices": {
+      "A": "Dữ liệu đầu vào bị chuẩn hóa",
+      "B": "Histogram không hợp cho dữ liệu liên tục",
+      "C": "Chọn độ rộng bin khác nhau",
+      "D": "Dùng thang đo trục y khác nhau"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98225",
+    "chapter": 7,
+    "question": "plt.xlabel(\"X-axis\") làm gì?",
+    "choices": {
+      "A": "Đặt nhãn trục x",
+      "B": "Thêm dữ liệu",
+      "C": "Đặt nhãn trục y",
+      "D": "Đặt tiêu đề"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98226",
+    "chapter": 7,
+    "question": "Muốn xem phân phối doanh thu có gần chuẩn không, nhưng lại vẽ pie chart tỷ trọng doanh thu theo giờ. Nguyên tắc nào bị vi phạm rõ nhất?",
+    "choices": {
+      "A": "Rõ ràng",
+      "B": "Khả dụng",
+      "C": "Trung thực",
+      "D": "Có mục tiêu"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98227",
+    "chapter": 7,
+    "question": "plt.yticks(rotation=90) làm gì?",
+    "choices": {
+      "A": "Thêm dữ liệu",
+      "B": "Xoay nhãn trục y 90 độ",
+      "C": "Thêm legend",
+      "D": "Thêm tiêu đề"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98228",
+    "chapter": 7,
+    "question": "Biểu đồ nào phù hợp nhất để xem xu hướng và chu kỳ của doanh thu hàng quý trong ba năm?",
+    "choices": {
+      "A": "Biểu đồ cột ngang",
+      "B": "Biểu đồ tròn",
+      "C": "Biểu đồ đường",
+      "D": "Histogram"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98229",
+    "chapter": 7,
+    "question": "plt.grid(True) làm gì?",
+    "choices": {
+      "A": "Thêm legend",
+      "B": "Thêm nhãn",
+      "C": "Hiển thị lưới",
+      "D": "Đổi màu đường"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98230",
+    "chapter": 7,
+    "question": "ax.legend() dùng làm gì?",
+    "choices": {
+      "A": "Hiển thị grid",
+      "B": "Hiển thị chú giải cho subplot",
+      "C": "Hiển thị tiêu đề",
+      "D": "Đổi màu đường"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98231",
+    "chapter": 7,
+    "question": "Hàm nào vẽ biểu đồ phân tán?",
+    "choices": {
+      "A": "plt.pie()",
+      "B": "plt.plot()",
+      "C": "plt.bar()",
+      "D": "plt.scatter()"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98232",
+    "chapter": 7,
+    "question": "Định dạng nào giúp biểu đồ vector giữ độ sắc nét khi phóng to?",
+    "choices": {
+      "A": "PNG",
+      "B": "BMP",
+      "C": "JPG",
+      "D": "PDF"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98233",
+    "chapter": 7,
+    "question": "Lệnh nào chọn subplot đầu trên lưới 2 hàng và 1 cột?",
+    "choices": {
+      "A": "plt.subplot(1,2,1)",
+      "B": "plt.subplots(1,2,1)",
+      "C": "plt.subplot(2,1,1)",
+      "D": "plt.subplots(2,1,1)"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98234",
+    "chapter": 7,
+    "question": "Cần so sánh trung vị giá nhà và ngoại lai giữa ba phường trên cùng hình. Dùng biểu đồ nào?",
+    "choices": {
+      "A": "Boxplot",
+      "B": "Biểu đồ đường",
+      "C": "Biểu đồ phân tán",
+      "D": "Biểu đồ thanh ngang"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98235",
+    "chapter": 7,
+    "question": "Lệnh nào vẽ cột pandas với nhãn xoay 45 độ, cột màu xanh và độ rộng 0,8?",
+    "choices": {
+      "A": "df.bar(color=45, rot='blue', width=0.8)",
+      "B": "df.plot.bar(c='b', rotation=0.8, width=45)",
+      "C": "df.plot(kind='bar', rotate=45, w=0.8, color='b')",
+      "D": "df.plot.bar(color='blue', rot=45, width=0.8)"
+    },
+    "answer": "D",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98236",
+    "chapter": 7,
+    "question": "Tham số color trong plt.plot() đặt thuộc tính nào?",
+    "choices": {
+      "A": "Màu đường",
+      "B": "Kiểu dữ liệu",
+      "C": "Kiểu đường",
+      "D": "Tên cột"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98237",
+    "chapter": 7,
+    "question": "Biểu đồ nào thể hiện tổng sản lượng điện theo năm và phần đóng góp của mỗi nguồn?",
+    "choices": {
+      "A": "Biểu đồ cột chồng",
+      "B": "Biểu đồ phân tán",
+      "C": "Biểu đồ chấm",
+      "D": "Biểu đồ mật độ"
+    },
+    "answer": "A",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98238",
+    "chapter": 7,
+    "question": "plt.xlim(0,10) dùng làm gì?",
+    "choices": {
+      "A": "Đặt nhãn trục x",
+      "B": "Giới hạn trục y",
+      "C": "Giới hạn trục x",
+      "D": "Hiển thị biểu đồ"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98239",
+    "chapter": 7,
+    "question": "Nguyên tắc nào không thuộc nhóm nguyên tắc trực quan hóa cơ bản theo giáo trình KHDL của NEU?",
+    "choices": {
+      "A": "Có mục tiêu",
+      "B": "Trung thực",
+      "C": "Thẩm mỹ",
+      "D": "Rõ ràng"
+    },
+    "answer": "C",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
+  },
+  {
+    "id": "Q98240",
+    "chapter": 7,
+    "question": "plt.pie([10,20,30], labels=['A','B','C']) làm gì?",
+    "choices": {
+      "A": "Vẽ đường",
+      "B": "Vẽ biểu đồ tròn có nhãn",
+      "C": "Vẽ cột",
+      "D": "Vẽ scatter"
+    },
+    "answer": "B",
+    "code": [],
+    "family": "LMS-LEC7",
+    "level": "Cơ bản",
+    "difficulty": 0,
+    "confidence": "da-duyet",
+    "duplicateOf": null,
+    "status": "active"
   }
 ]
